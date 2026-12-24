@@ -1,6 +1,6 @@
 # Competency questions, answered
 
-Each query in this folder run against the released `pizza.owl` (reasoned with ELK), with OntoBoard > ROBOT > SPARQL... These answers are regenerated on every release.
+Each query in this folder run against the released `pizza.owl` (1.1.0, reasoned with HermiT), with OntoBoard 1.160.0's *OntoBoard > Check and test > SPARQL...*, *Ask about*: what is asserted - except where a question says it was asked with the reasoner. These answers are regenerated on every release.
 
 ## CQ1: What are the base and the toppings of the Margherita on the menu?
 
@@ -60,11 +60,11 @@ Each query in this folder run against the released `pizza.owl` (reasoned with EL
 
 | pizza | amount | currency |
 |---|---|---|
-| diavola (menu item) | 10.50 | euro |
-| funghi (menu item) | 9.50 | euro |
-| hawaiian (menu item) | 10.00 | euro |
-| margherita (menu item) | 8.50 | euro |
-| quattro formaggi (menu item) | 11.00 | euro |
+| diavola (menu item) | 10.5 | euro |
+| funghi (menu item) | 9.5 | euro |
+| hawaiian (menu item) | 10.0 | euro |
+| margherita (menu item) | 8.5 | euro |
+| quattro formaggi (menu item) | 11.0 | euro |
 
 ## CQ7: Which pizzas cost less than 10 euros?
 
@@ -72,5 +72,16 @@ Each query in this folder run against the released `pizza.owl` (reasoned with EL
 
 | pizza | amount |
 |---|---|
-| margherita (menu item) | 8.50 |
-| funghi (menu item) | 9.50 |
+| margherita (menu item) | 8.5 |
+| funghi (menu item) | 9.5 |
+
+## CQ7 by the class: which pizzas on the menu are a 'pizza under 10 euros'?
+
+`cq7-pizza-under-10-euros.rq` - 2 row(s)
+
+Asked with *Ask about*: what is asserted and what the reasoner concludes (HermiT). Over what is asserted alone it has no rows: nobody asserted which pizzas are under 10 euros.
+
+| pizza |
+|---|
+| funghi (menu item) |
+| margherita (menu item) |

@@ -2,12 +2,12 @@
   "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
   "header" : {
     "languages" : [ "en", "undefined" ],
-    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2000/01/rdf-schema", "http://www.ontologydesignpatterns.org/cp/owl/componency.owl", "http://www.ontologydesignpatterns.org/cp/owl/classification.owl", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl", "http://www.ontologydesignpatterns.org/cp/owl/partof.owl", "http://www.w3.org/2001/XMLSchema", "http://www.ontologydesignpatterns.org/cp/owl/price.owl" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2000/01/rdf-schema", "http://www.ontologydesignpatterns.org/cp/owl/componency.owl", "http://www.ontologydesignpatterns.org/cp/owl/classification.owl", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl", "http://www.ontologydesignpatterns.org/cp/owl/partof.owl", "http://www.w3.org/2001/XMLSchema", "http://www.ontologydesignpatterns.org/cp/owl/price.owl", "https://ebrahimnorouzi.github.io/pizza-ontology" ],
     "title" : {
       "en" : "Pizza Ontology"
     },
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "version" : "1.0.0",
+    "version" : "1.1.0",
     "description" : {
       "en" : "A pizza ontology built with OntoBoard from ontology design patterns, following the eXtreme Design methodology."
     },
@@ -24,7 +24,7 @@
       "versionInfo" : [ {
         "identifier" : "versionInfo",
         "language" : "undefined",
-        "value" : "1.0.0",
+        "value" : "1.1.0",
         "type" : "label"
       } ],
       "title" : [ {
@@ -40,67 +40,70 @@
     "id" : "3",
     "type" : "owl:Class"
   }, {
-    "id" : "5",
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "13",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "21",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "25",
     "type" : "owl:Class"
   }, {
     "id" : "11",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "12",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "14",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "26",
     "type" : "owl:Class"
   }, {
-    "id" : "9",
+    "id" : "33",
     "type" : "owl:Class"
   }, {
-    "id" : "34",
+    "id" : "35",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "20",
     "type" : "owl:Class"
   }, {
-    "id" : "37",
-    "type" : "owl:Class"
-  }, {
-    "id" : "7",
+    "id" : "5",
     "type" : "owl:Class"
   }, {
     "id" : "54",
     "type" : "owl:Class"
   }, {
-    "id" : "23",
+    "id" : "24",
     "type" : "owl:Class"
   }, {
-    "id" : "50",
+    "id" : "44",
     "type" : "owl:Class"
   }, {
-    "id" : "32",
-    "type" : "owl:Class"
-  }, {
-    "id" : "47",
+    "id" : "31",
     "type" : "owl:Class"
   }, {
     "id" : "58",
     "type" : "owl:Class"
   }, {
-    "id" : "6",
+    "id" : "59",
     "type" : "owl:Class"
   }, {
     "id" : "57",
     "type" : "owl:Class"
   }, {
-    "id" : "20",
-    "type" : "owl:Class"
-  }, {
-    "id" : "43",
-    "type" : "owl:Class"
-  }, {
     "id" : "4",
     "type" : "owl:Class"
   }, {
-    "id" : "22",
+    "id" : "41",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
     "type" : "owl:intersectionOf"
   }, {
     "id" : "55",
@@ -109,55 +112,66 @@
     "id" : "87",
     "type" : "owl:Class"
   }, {
-    "id" : "17",
+    "id" : "37",
     "type" : "owl:Class"
   }, {
     "id" : "2",
     "type" : "owl:Class"
   }, {
-    "id" : "79",
-    "type" : "owl:Class"
-  }, {
-    "id" : "85",
-    "type" : "owl:Class"
-  }, {
-    "id" : "27",
-    "type" : "owl:Class"
-  }, {
-    "id" : "1",
-    "type" : "owl:Class"
-  }, {
-    "id" : "29",
-    "type" : "owl:Class"
-  }, {
     "id" : "80",
+    "type" : "owl:Class"
+  }, {
+    "id" : "86",
+    "type" : "owl:Class"
+  }, {
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "9",
     "type" : "owl:Class"
   }, {
     "id" : "28",
     "type" : "owl:Class"
   }, {
-    "id" : "35",
+    "id" : "81",
     "type" : "owl:Class"
   }, {
-    "id" : "30",
+    "id" : "27",
+    "type" : "owl:Class"
+  }, {
+    "id" : "34",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "59",
+    "id" : "60",
     "type" : "owl:Class"
   }, {
-    "id" : "33",
+    "id" : "32",
     "type" : "owl:Class"
   }, {
-    "id" : "25",
+    "id" : "39",
     "type" : "owl:Class"
   }, {
     "id" : "56",
     "type" : "owl:Class"
   }, {
-    "id" : "16",
+    "id" : "17",
     "type" : "owl:Class"
   } ],
   "classAttribute" : [ {
+    "iri" : "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#Concept",
+    "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/classification.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Concept",
+      "undefined" : "Concept"
+    },
+    "subClasses" : [ "4", "5" ],
+    "attributes" : [ "external" ],
+    "id" : "3"
+  }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ParmesanTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
     "instances" : 0,
@@ -181,39 +195,28 @@
         "en" : "quattro formaggi parmesan"
       }
     } ],
-    "id" : "3",
-    "superClasses" : [ "4" ]
-  }, {
-    "iri" : "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#Concept",
-    "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/classification.owl",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Concept",
-      "undefined" : "Concept"
-    },
-    "subClasses" : [ "6", "7" ],
-    "attributes" : [ "external" ],
-    "id" : "5"
+    "id" : "6",
+    "superClasses" : [ "7" ]
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "11",
+    "id" : "12",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "13",
     "label" : {
       "undefined" : "Thing"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "12",
+    "id" : "21",
     "label" : {
       "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2002/07/owl#Thing",
-    "baseIri" : "http://owl2vowl.de",
-    "id" : "14",
-    "label" : {
-      "undefined" : "Thing"
     }
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PizzaBase",
@@ -231,18 +234,24 @@
       "IRI-based" : "PizzaBase",
       "en" : "pizza base"
     },
-    "subClasses" : [ "28", "29" ],
-    "id" : "26",
-    "superClasses" : [ "27" ]
+    "subClasses" : [ "27", "28" ],
+    "id" : "25",
+    "superClasses" : [ "26" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "A named pizza topped with mozzarella, tomato, ham, pineapple.",
+        "value" : "A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping.",
         "type" : "label"
       } ]
     },
@@ -258,8 +267,8 @@
         "en" : "hawaiian (menu item)"
       }
     } ],
-    "id" : "9",
-    "superClasses" : [ "30", "2" ]
+    "id" : "11",
+    "superClasses" : [ "29", "2" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#FruitTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -276,9 +285,35 @@
       "IRI-based" : "FruitTopping",
       "en" : "fruit topping"
     },
-    "subClasses" : [ "35" ],
-    "id" : "34",
-    "superClasses" : [ "33" ]
+    "subClasses" : [ "34" ],
+    "id" : "33",
+    "superClasses" : [ "32" ]
+  }, {
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000",
+    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology",
+    "instances" : 0,
+    "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "A pizza that has a menu price in euros whose value is less than 10.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "PIZZA_0001000",
+      "en" : "pizza under 10 euros"
+    },
+    "intersection" : [ "31" ],
+    "attributes" : [ "external", "intersection" ],
+    "id" : "35",
+    "superClasses" : [ "31" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#FontinaTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -303,8 +338,8 @@
         "en" : "quattro formaggi fontina"
       }
     } ],
-    "id" : "37",
-    "superClasses" : [ "4" ]
+    "id" : "20",
+    "superClasses" : [ "7" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#DietCategory",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -329,8 +364,8 @@
         "en" : "vegetarian"
       }
     } ],
-    "id" : "7",
-    "superClasses" : [ "5" ]
+    "id" : "5",
+    "superClasses" : [ "3" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ChiliPepperTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -348,7 +383,7 @@
       "en" : "chili pepper topping"
     },
     "id" : "54",
-    "superClasses" : [ "23", "55" ]
+    "superClasses" : [ "24", "55" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -366,8 +401,8 @@
       "en" : "spicy topping"
     },
     "subClasses" : [ "54", "56" ],
-    "id" : "23",
-    "superClasses" : [ "33" ]
+    "id" : "24",
+    "superClasses" : [ "32" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#HamTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -392,7 +427,7 @@
         "en" : "hawaiian ham"
       }
     } ],
-    "id" : "50",
+    "id" : "44",
     "superClasses" : [ "57" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza",
@@ -410,18 +445,24 @@
       "IRI-based" : "Pizza",
       "en" : "pizza"
     },
-    "subClasses" : [ "22", "30", "2" ],
-    "id" : "32",
-    "superClasses" : [ "27" ]
+    "subClasses" : [ "23", "35", "29", "2" ],
+    "id" : "31",
+    "superClasses" : [ "26" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "A named pizza topped with mozzarella, tomato, mushroom.",
+        "value" : "A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping.",
         "type" : "label"
       } ]
     },
@@ -437,8 +478,8 @@
         "en" : "funghi (menu item)"
       }
     } ],
-    "id" : "47",
-    "superClasses" : [ "30", "2" ]
+    "id" : "58",
+    "superClasses" : [ "29", "2" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -456,18 +497,18 @@
       "en" : "menu price"
     },
     "individuals" : [ {
-      "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price",
-      "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-      "labels" : {
-        "IRI-based" : "menu_quattro_formaggi_price",
-        "en" : "quattro formaggi price"
-      }
-    }, {
       "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price",
       "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
       "labels" : {
         "IRI-based" : "menu_diavola_price",
         "en" : "diavola price"
+      }
+    }, {
+      "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price",
+      "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
+      "labels" : {
+        "IRI-based" : "menu_quattro_formaggi_price",
+        "en" : "quattro formaggi price"
       }
     }, {
       "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price",
@@ -491,8 +532,27 @@
         "en" : "funghi price"
       }
     } ],
-    "id" : "58",
-    "superClasses" : [ "59" ]
+    "id" : "59",
+    "superClasses" : [ "60" ]
+  }, {
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MeatTopping",
+    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "A pizza topping made of meat.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "MeatTopping",
+      "en" : "meat topping"
+    },
+    "subClasses" : [ "44", "56" ],
+    "id" : "57",
+    "superClasses" : [ "32" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicinessLevel",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -524,27 +584,8 @@
         "en" : "mild"
       }
     } ],
-    "id" : "6",
-    "superClasses" : [ "5" ]
-  }, {
-    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MeatTopping",
-    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "A pizza topping made of meat.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "MeatTopping",
-      "en" : "meat topping"
-    },
-    "subClasses" : [ "50", "56" ],
-    "id" : "57",
-    "superClasses" : [ "33" ]
+    "id" : "4",
+    "superClasses" : [ "3" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#GorgonzolaTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -569,17 +610,23 @@
         "en" : "quattro formaggi gorgonzola"
       }
     } ],
-    "id" : "20",
-    "superClasses" : [ "4" ]
+    "id" : "41",
+    "superClasses" : [ "7" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "A named pizza topped with mozzarella, tomato.",
+        "value" : "A named pizza that has a mozzarella topping and a tomato topping.",
         "type" : "label"
       } ]
     },
@@ -595,8 +642,8 @@
         "en" : "margherita (menu item)"
       }
     } ],
-    "id" : "43",
-    "superClasses" : [ "30", "2" ]
+    "id" : "1",
+    "superClasses" : [ "29", "2" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -613,9 +660,9 @@
       "IRI-based" : "CheeseTopping",
       "en" : "cheese topping"
     },
-    "subClasses" : [ "3", "20", "37", "25" ],
-    "id" : "4",
-    "superClasses" : [ "33" ]
+    "subClasses" : [ "6", "41", "20", "39" ],
+    "id" : "7",
+    "superClasses" : [ "32" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -632,11 +679,11 @@
       "IRI-based" : "SpicyPizza",
       "en" : "spicy pizza"
     },
-    "subClasses" : [ "1" ],
-    "intersection" : [ "32" ],
+    "subClasses" : [ "9" ],
+    "intersection" : [ "31" ],
     "attributes" : [ "intersection" ],
-    "id" : "22",
-    "superClasses" : [ "32" ]
+    "id" : "23",
+    "superClasses" : [ "31" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#VegetableTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -653,9 +700,9 @@
       "IRI-based" : "VegetableTopping",
       "en" : "vegetable topping"
     },
-    "subClasses" : [ "79", "17", "54", "80" ],
+    "subClasses" : [ "80", "37", "54", "81" ],
     "id" : "55",
-    "superClasses" : [ "33" ]
+    "superClasses" : [ "32" ]
   }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#Entity",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/classification.owl",
@@ -718,7 +765,7 @@
         "en" : "margherita tomato"
       }
     } ],
-    "id" : "17",
+    "id" : "37",
     "superClasses" : [ "55" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza",
@@ -736,9 +783,9 @@
       "IRI-based" : "NamedPizza",
       "en" : "named pizza"
     },
-    "subClasses" : [ "9", "1", "43", "16", "47" ],
+    "subClasses" : [ "11", "9", "1", "17", "58" ],
     "id" : "2",
-    "superClasses" : [ "32" ]
+    "superClasses" : [ "31" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MushroomTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -763,7 +810,7 @@
         "en" : "funghi mushroom"
       }
     } ],
-    "id" : "79",
+    "id" : "80",
     "superClasses" : [ "55" ]
   }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#Currency",
@@ -793,7 +840,7 @@
       "undefined" : "A system of money in general use in a particular country."
     },
     "attributes" : [ "external" ],
-    "id" : "85"
+    "id" : "86"
   }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/componency.owl#Object",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/componency.owl",
@@ -810,21 +857,27 @@
       "IRI-based" : "Object",
       "en" : "Object"
     },
-    "subClasses" : [ "26", "33", "32" ],
+    "subClasses" : [ "25", "32", "31" ],
     "comment" : {
       "undefined" : "Any physical, social, or mental object, or a substance"
     },
     "attributes" : [ "external" ],
-    "id" : "27"
+    "id" : "26"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "A named pizza topped with mozzarella, tomato, spicysalami.",
+        "value" : "A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping.",
         "type" : "label"
       } ]
     },
@@ -840,8 +893,8 @@
         "en" : "diavola (menu item)"
       }
     } ],
-    "id" : "1",
-    "superClasses" : [ "22", "30", "2" ]
+    "id" : "9",
+    "superClasses" : [ "23", "29", "2" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ThinAndCrispyBase",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -887,8 +940,8 @@
         "en" : "hawaiian base"
       }
     } ],
-    "id" : "29",
-    "superClasses" : [ "26" ]
+    "id" : "28",
+    "superClasses" : [ "25" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#OliveTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -905,7 +958,7 @@
       "IRI-based" : "OliveTopping",
       "en" : "olive topping"
     },
-    "id" : "80",
+    "id" : "81",
     "superClasses" : [ "55" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#DeepPanBase",
@@ -931,8 +984,8 @@
         "en" : "funghi base"
       }
     } ],
-    "id" : "28",
-    "superClasses" : [ "26" ]
+    "id" : "27",
+    "superClasses" : [ "25" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PineappleTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -957,8 +1010,8 @@
         "en" : "hawaiian pineapple"
       }
     } ],
-    "id" : "35",
-    "superClasses" : [ "34" ]
+    "id" : "34",
+    "superClasses" : [ "33" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -975,11 +1028,11 @@
       "IRI-based" : "CheesyPizza",
       "en" : "cheesy pizza"
     },
-    "subClasses" : [ "9", "1", "43", "16", "47" ],
-    "intersection" : [ "32" ],
+    "subClasses" : [ "11", "9", "1", "17", "58" ],
+    "intersection" : [ "31" ],
     "attributes" : [ "intersection" ],
-    "id" : "30",
-    "superClasses" : [ "32" ]
+    "id" : "29",
+    "superClasses" : [ "31" ]
   }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#Price",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl",
@@ -996,12 +1049,12 @@
       "IRI-based" : "Price",
       "en" : "Price"
     },
-    "subClasses" : [ "58" ],
+    "subClasses" : [ "59" ],
     "comment" : {
       "undefined" : "The amount of money expected, required, or given in payment for something."
     },
     "attributes" : [ "external" ],
-    "id" : "59"
+    "id" : "60"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PizzaTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -1018,9 +1071,9 @@
       "IRI-based" : "PizzaTopping",
       "en" : "pizza topping"
     },
-    "subClasses" : [ "4", "57", "34", "23", "55" ],
-    "id" : "33",
-    "superClasses" : [ "27" ]
+    "subClasses" : [ "7", "57", "33", "24", "55" ],
+    "id" : "32",
+    "superClasses" : [ "26" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -1073,8 +1126,8 @@
         "en" : "funghi mozzarella"
       }
     } ],
-    "id" : "25",
-    "superClasses" : [ "4" ]
+    "id" : "39",
+    "superClasses" : [ "7" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicySalamiTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -1100,16 +1153,22 @@
       }
     } ],
     "id" : "56",
-    "superClasses" : [ "57", "23" ]
+    "superClasses" : [ "57", "24" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "A named pizza topped with mozzarella, parmesan, gorgonzola, fontina, tomato.",
+        "value" : "A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping, a fontina topping and a tomato topping.",
         "type" : "label"
       } ]
     },
@@ -1125,8 +1184,8 @@
         "en" : "quattro formaggi (menu item)"
       }
     } ],
-    "id" : "16",
-    "superClasses" : [ "30", "2" ]
+    "id" : "17",
+    "superClasses" : [ "29", "2" ]
   } ],
   "property" : [ {
     "id" : "0",
@@ -1138,22 +1197,22 @@
     "id" : "10",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "13",
+    "id" : "14",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "15",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "16",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "19",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "21",
+    "id" : "22",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "24",
-    "type" : "owl:someValuesFrom"
-  }, {
-    "id" : "31",
+    "id" : "30",
     "type" : "owl:objectProperty"
   }, {
     "id" : "36",
@@ -1162,31 +1221,31 @@
     "id" : "38",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "39",
-    "type" : "owl:someValuesFrom"
-  }, {
     "id" : "40",
-    "type" : "owl:someValuesFrom"
-  }, {
-    "id" : "41",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "42",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "44",
+    "id" : "43",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "45",
-    "type" : "owl:objectProperty"
+    "type" : "owl:someValuesFrom"
   }, {
     "id" : "46",
     "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "47",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "48",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "49",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "50",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "51",
@@ -1196,9 +1255,6 @@
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "53",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "60",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "61",
@@ -1226,16 +1282,16 @@
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "69",
-    "type" : "owl:objectProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "70",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "71",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "73",
+    "id" : "71",
     "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "72",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "74",
     "type" : "rdfs:SubClassOf"
@@ -1252,7 +1308,7 @@
     "id" : "78",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "81",
+    "id" : "79",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "82",
@@ -1262,13 +1318,13 @@
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "84",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "85",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "86",
-    "type" : "owl:datatypeProperty"
-  }, {
     "id" : "88",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "89",
     "type" : "rdfs:SubClassOf"
@@ -1289,13 +1345,13 @@
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "95",
-    "type" : "owl:objectProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "96",
     "type" : "owl:objectProperty"
   }, {
     "id" : "97",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "98",
     "type" : "rdfs:SubClassOf"
@@ -1316,16 +1372,19 @@
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "104",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "105",
     "type" : "owl:disjointWith"
   }, {
     "id" : "106",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "72",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "108",
+    "id" : "107",
     "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "73",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "109",
     "type" : "owl:someValuesFrom"
@@ -1340,12 +1399,15 @@
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "113",
-    "type" : "owl:allValuesFrom"
+    "type" : "owl:someValuesFrom"
   }, {
     "id" : "114",
     "type" : "owl:allValuesFrom"
   }, {
     "id" : "115",
+    "type" : "owl:allValuesFrom"
+  }, {
+    "id" : "116",
     "type" : "owl:objectProperty"
   } ],
   "propertyAttribute" : [ {
@@ -1359,19 +1421,24 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "8"
   }, {
-    "range" : "5",
-    "domain" : "7",
+    "range" : "2",
+    "domain" : "11",
     "attributes" : [ "anonymous", "object" ],
     "id" : "10"
   }, {
-    "range" : "5",
-    "domain" : "6",
+    "range" : "3",
+    "domain" : "5",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "13"
+    "id" : "14"
+  }, {
+    "range" : "3",
+    "domain" : "4",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "15"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "17",
+    "range" : "6",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -1385,9 +1452,9 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "16",
+    "domain" : "17",
     "attributes" : [ "someValues", "object" ],
-    "id" : "15"
+    "id" : "16"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -1405,13 +1472,13 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "16",
+    "domain" : "17",
     "attributes" : [ "someValues", "object" ],
     "id" : "19"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "23",
+    "range" : "24",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -1425,13 +1492,13 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "22",
+    "domain" : "23",
     "attributes" : [ "someValues", "object" ],
-    "id" : "21"
+    "id" : "22"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "25",
+    "range" : "32",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -1445,29 +1512,9 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "16",
-    "attributes" : [ "someValues", "object" ],
-    "id" : "24"
-  }, {
-    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
-    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "33",
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "Relates a pizza to a topping on it.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "hasTopping",
-      "en" : "has topping"
-    },
-    "superproperty" : [ "18" ],
-    "domain" : "32",
+    "domain" : "31",
     "attributes" : [ "object" ],
-    "id" : "31"
+    "id" : "30"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -1485,33 +1532,33 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "16",
+    "domain" : "17",
     "attributes" : [ "someValues", "object" ],
     "id" : "36"
   }, {
-    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasBase",
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "26",
+    "range" : "39",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "Relates a pizza to the base it is built on.",
+        "value" : "Relates a pizza to a topping on it.",
         "type" : "label"
       } ]
     },
     "label" : {
-      "IRI-based" : "hasBase",
-      "en" : "has base"
+      "IRI-based" : "hasTopping",
+      "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "32",
+    "domain" : "17",
     "attributes" : [ "someValues", "object" ],
     "id" : "38"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "3",
+    "range" : "41",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -1525,33 +1572,13 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "16",
-    "attributes" : [ "someValues", "object" ],
-    "id" : "39"
-  }, {
-    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
-    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "25",
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "Relates a pizza to a topping on it.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "hasTopping",
-      "en" : "has topping"
-    },
-    "superproperty" : [ "18" ],
-    "domain" : "9",
+    "domain" : "17",
     "attributes" : [ "someValues", "object" ],
     "id" : "40"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "35",
+    "range" : "39",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -1565,33 +1592,13 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "9",
-    "attributes" : [ "someValues", "object" ],
-    "id" : "41"
-  }, {
-    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
-    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "25",
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "Relates a pizza to a topping on it.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "hasTopping",
-      "en" : "has topping"
-    },
-    "superproperty" : [ "18" ],
-    "domain" : "43",
+    "domain" : "1",
     "attributes" : [ "someValues", "object" ],
     "id" : "42"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "17",
+    "range" : "44",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -1605,13 +1612,13 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "43",
+    "domain" : "11",
     "attributes" : [ "someValues", "object" ],
-    "id" : "44"
+    "id" : "43"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasBase",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "26",
+    "range" : "25",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -1625,13 +1632,13 @@
       "en" : "has base"
     },
     "superproperty" : [ "18" ],
-    "domain" : "32",
-    "attributes" : [ "object" ],
+    "domain" : "31",
+    "attributes" : [ "someValues", "object" ],
     "id" : "45"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "17",
+    "range" : "37",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -1645,13 +1652,33 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "47",
+    "domain" : "1",
     "attributes" : [ "someValues", "object" ],
     "id" : "46"
   }, {
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasBase",
+    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
+    "range" : "25",
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "Relates a pizza to the base it is built on.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasBase",
+      "en" : "has base"
+    },
+    "superproperty" : [ "18" ],
+    "domain" : "31",
+    "attributes" : [ "object" ],
+    "id" : "47"
+  }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "17",
+    "range" : "37",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -1665,13 +1692,13 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "9",
+    "domain" : "11",
     "attributes" : [ "someValues", "object" ],
     "id" : "48"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "50",
+    "range" : "34",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -1685,73 +1712,93 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "9",
+    "domain" : "11",
     "attributes" : [ "someValues", "object" ],
     "id" : "49"
   }, {
-    "range" : "4",
-    "domain" : "25",
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
+    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
+    "range" : "39",
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "Relates a pizza to a topping on it.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasTopping",
+      "en" : "has topping"
+    },
+    "superproperty" : [ "18" ],
+    "domain" : "11",
+    "attributes" : [ "someValues", "object" ],
+    "id" : "50"
+  }, {
+    "range" : "7",
+    "domain" : "39",
     "attributes" : [ "anonymous", "object" ],
     "id" : "51"
   }, {
-    "range" : "30",
-    "domain" : "1",
+    "range" : "29",
+    "domain" : "9",
     "attributes" : [ "anonymous", "object" ],
     "id" : "52"
   }, {
-    "range" : "30",
-    "domain" : "9",
+    "range" : "29",
+    "domain" : "11",
     "attributes" : [ "anonymous", "object" ],
     "id" : "53"
   }, {
-    "range" : "4",
-    "domain" : "3",
+    "range" : "7",
+    "domain" : "6",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "60"
+    "id" : "61"
   }, {
     "range" : "57",
     "domain" : "56",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "61"
-  }, {
-    "range" : "4",
-    "domain" : "37",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "62"
   }, {
-    "range" : "4",
+    "range" : "7",
     "domain" : "20",
     "attributes" : [ "anonymous", "object" ],
     "id" : "63"
   }, {
-    "range" : "32",
-    "domain" : "30",
+    "range" : "7",
+    "domain" : "41",
     "attributes" : [ "anonymous", "object" ],
     "id" : "64"
   }, {
-    "range" : "32",
-    "domain" : "22",
+    "range" : "31",
+    "domain" : "29",
     "attributes" : [ "anonymous", "object" ],
     "id" : "65"
   }, {
-    "range" : "57",
-    "domain" : "50",
+    "range" : "31",
+    "domain" : "35",
     "attributes" : [ "anonymous", "object" ],
     "id" : "66"
   }, {
-    "range" : "32",
-    "domain" : "2",
+    "range" : "57",
+    "domain" : "44",
     "attributes" : [ "anonymous", "object" ],
     "id" : "67"
   }, {
-    "range" : "27",
-    "domain" : "32",
+    "range" : "31",
+    "domain" : "2",
     "attributes" : [ "anonymous", "object" ],
     "id" : "68"
   }, {
+    "range" : "31",
+    "domain" : "23",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "69"
+  }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#isPriceOf",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl",
-    "range" : "14",
+    "range" : "12",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -1764,19 +1811,19 @@
       "IRI-based" : "isPriceOf",
       "en" : "is price of"
     },
-    "domain" : "59",
+    "domain" : "60",
     "attributes" : [ "external", "object" ],
-    "id" : "69"
-  }, {
-    "range" : "27",
-    "domain" : "33",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "70"
   }, {
+    "range" : "26",
+    "domain" : "31",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "71"
+  }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/partof.owl#hasPart",
-    "inverse" : "72",
+    "inverse" : "73",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/partof.owl",
-    "range" : "11",
+    "range" : "13",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -1789,62 +1836,62 @@
       "IRI-based" : "hasPart",
       "en" : "has part"
     },
-    "domain" : "11",
+    "domain" : "13",
     "subproperty" : [ "18" ],
     "comment" : {
       "undefined" : "A transitive relation expressing parthood between any entities, e.g. 'the human body has a brain as part'. When specializing this pattern, take care of restricting the domain and range appropriately, since it could be counterintuitive to use this relation arbitrarily, e.g. between animals and planets. For an intransitive partof pattern, see 'componency'."
     },
-    "attributes" : [ "transitive", "external", "object" ],
-    "id" : "71"
+    "attributes" : [ "external", "object", "transitive" ],
+    "id" : "72"
   }, {
-    "range" : "27",
-    "domain" : "26",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "73"
-  }, {
-    "range" : "34",
-    "domain" : "35",
+    "range" : "26",
+    "domain" : "32",
     "attributes" : [ "anonymous", "object" ],
     "id" : "74"
   }, {
-    "range" : "26",
-    "domain" : "29",
+    "range" : "24",
+    "domain" : "54",
     "attributes" : [ "anonymous", "object" ],
     "id" : "75"
   }, {
-    "range" : "23",
-    "domain" : "56",
+    "range" : "33",
+    "domain" : "34",
     "attributes" : [ "anonymous", "object" ],
     "id" : "76"
   }, {
-    "range" : "23",
-    "domain" : "54",
+    "range" : "26",
+    "domain" : "25",
     "attributes" : [ "anonymous", "object" ],
     "id" : "77"
   }, {
-    "range" : "2",
-    "domain" : "16",
+    "range" : "24",
+    "domain" : "56",
     "attributes" : [ "anonymous", "object" ],
     "id" : "78"
   }, {
     "range" : "2",
-    "domain" : "43",
+    "domain" : "58",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "81"
+    "id" : "79"
   }, {
-    "range" : "26",
-    "domain" : "28",
+    "range" : "2",
+    "domain" : "17",
     "attributes" : [ "anonymous", "object" ],
     "id" : "82"
   }, {
-    "range" : "2",
-    "domain" : "47",
+    "range" : "25",
+    "domain" : "28",
     "attributes" : [ "anonymous", "object" ],
     "id" : "83"
   }, {
+    "range" : "25",
+    "domain" : "27",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "84"
+  }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl",
-    "range" : "85",
+    "range" : "86",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -1858,13 +1905,13 @@
       "en" : "has currency"
     },
     "cardinality" : "1",
-    "domain" : "59",
+    "domain" : "60",
     "attributes" : [ "external", "object" ],
-    "id" : "84"
+    "id" : "85"
   }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl",
-    "range" : "12",
+    "range" : "21",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -1878,60 +1925,60 @@
       "en" : "has value"
     },
     "minCardinality" : "1",
-    "domain" : "59",
-    "attributes" : [ "datatype", "external" ],
-    "id" : "86"
+    "domain" : "60",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "88"
   }, {
     "range" : "55",
     "domain" : "54",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "88"
+    "id" : "89"
   }, {
     "range" : "55",
-    "domain" : "17",
+    "domain" : "37",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "89"
+    "id" : "90"
+  }, {
+    "range" : "55",
+    "domain" : "81",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "91"
+  }, {
+    "range" : "32",
+    "domain" : "55",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "92"
+  }, {
+    "range" : "32",
+    "domain" : "24",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "93"
   }, {
     "range" : "55",
     "domain" : "80",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "90"
-  }, {
-    "range" : "33",
-    "domain" : "23",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "91"
-  }, {
-    "range" : "33",
-    "domain" : "34",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "92"
-  }, {
-    "range" : "55",
-    "domain" : "79",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "93"
-  }, {
-    "range" : "33",
-    "domain" : "55",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "94"
+  }, {
+    "range" : "23",
+    "domain" : "9",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "95"
   }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#isClassifiedBy",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/classification.owl",
-    "range" : "5",
+    "range" : "3",
     "label" : {
       "IRI-based" : "isClassifiedBy",
       "undefined" : "isClassifiedBy"
     },
     "domain" : "87",
     "attributes" : [ "external", "object" ],
-    "id" : "95"
+    "id" : "96"
   }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasPrice",
-    "inverse" : "69",
+    "inverse" : "70",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl",
-    "range" : "59",
+    "range" : "60",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -1944,53 +1991,53 @@
       "IRI-based" : "hasPrice",
       "en" : "has price"
     },
-    "domain" : "14",
+    "domain" : "12",
     "attributes" : [ "external", "object" ],
-    "id" : "96"
-  }, {
-    "range" : "33",
-    "domain" : "4",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "97"
   }, {
-    "range" : "22",
-    "domain" : "1",
+    "range" : "32",
+    "domain" : "57",
     "attributes" : [ "anonymous", "object" ],
     "id" : "98"
   }, {
-    "range" : "33",
-    "domain" : "57",
+    "range" : "32",
+    "domain" : "7",
     "attributes" : [ "anonymous", "object" ],
     "id" : "99"
   }, {
-    "range" : "30",
-    "domain" : "16",
+    "range" : "32",
+    "domain" : "33",
     "attributes" : [ "anonymous", "object" ],
     "id" : "100"
   }, {
-    "range" : "30",
-    "domain" : "43",
+    "range" : "29",
+    "domain" : "17",
     "attributes" : [ "anonymous", "object" ],
     "id" : "101"
   }, {
-    "range" : "59",
-    "domain" : "58",
+    "range" : "29",
+    "domain" : "1",
     "attributes" : [ "anonymous", "object" ],
     "id" : "102"
   }, {
-    "range" : "30",
-    "domain" : "47",
+    "range" : "60",
+    "domain" : "59",
     "attributes" : [ "anonymous", "object" ],
     "id" : "103"
   }, {
-    "range" : "59",
-    "domain" : "85",
+    "range" : "29",
+    "domain" : "58",
     "attributes" : [ "anonymous", "object" ],
     "id" : "104"
   }, {
+    "range" : "60",
+    "domain" : "86",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "105"
+  }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "4",
+    "range" : "7",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -2004,13 +2051,33 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "30",
+    "domain" : "29",
     "attributes" : [ "someValues", "object" ],
     "id" : "106"
   }, {
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
+    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
+    "range" : "37",
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "Relates a pizza to a topping on it.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasTopping",
+      "en" : "has topping"
+    },
+    "superproperty" : [ "18" ],
+    "domain" : "9",
+    "attributes" : [ "someValues", "object" ],
+    "id" : "107"
+  }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/partof.owl#isPartOf",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/partof.owl",
-    "range" : "11",
+    "range" : "13",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -2023,13 +2090,13 @@
       "IRI-based" : "isPartOf",
       "en" : "is part of"
     },
-    "domain" : "11",
-    "subproperty" : [ "107" ],
+    "domain" : "13",
+    "subproperty" : [ "108" ],
     "comment" : {
       "undefined" : "A transitive relation expressing parthood between any entities, e.g. 'brain is a part of the human body'. When specializing this pattern, take care of restricting the domain and range appropriately, since it could be counterintuitive to use this relation arbitrarily, e.g. between animals and planets. For an intransitive partof pattern, see 'componency'."
     },
-    "attributes" : [ "transitive", "external", "object" ],
-    "id" : "72"
+    "attributes" : [ "external", "object", "transitive" ],
+    "id" : "73"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
@@ -2047,33 +2114,13 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "1",
-    "attributes" : [ "someValues", "object" ],
-    "id" : "108"
-  }, {
-    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
-    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "25",
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "Relates a pizza to a topping on it.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "hasTopping",
-      "en" : "has topping"
-    },
-    "superproperty" : [ "18" ],
-    "domain" : "1",
+    "domain" : "9",
     "attributes" : [ "someValues", "object" ],
     "id" : "109"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "17",
+    "range" : "39",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -2087,13 +2134,13 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "1",
+    "domain" : "9",
     "attributes" : [ "someValues", "object" ],
     "id" : "110"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "79",
+    "range" : "80",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -2107,13 +2154,13 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "47",
+    "domain" : "58",
     "attributes" : [ "someValues", "object" ],
     "id" : "111"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
-    "range" : "25",
+    "range" : "37",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -2127,14 +2174,34 @@
       "en" : "has topping"
     },
     "superproperty" : [ "18" ],
-    "domain" : "47",
+    "domain" : "58",
     "attributes" : [ "someValues", "object" ],
     "id" : "112"
   }, {
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping",
+    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
+    "range" : "39",
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "Relates a pizza to a topping on it.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasTopping",
+      "en" : "has topping"
+    },
+    "superproperty" : [ "18" ],
+    "domain" : "58",
+    "attributes" : [ "someValues", "object" ],
+    "id" : "113"
+  }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/componency.owl#hasComponent",
-    "inverse" : "107",
+    "inverse" : "108",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/componency.owl",
-    "range" : "27",
+    "range" : "26",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -2147,18 +2214,18 @@
       "IRI-based" : "hasComponent",
       "en" : "has component"
     },
-    "superproperty" : [ "71" ],
-    "domain" : "27",
-    "subproperty" : [ "31", "45" ],
+    "superproperty" : [ "72" ],
+    "domain" : "26",
+    "subproperty" : [ "30", "47" ],
     "comment" : {
       "undefined" : "The hasPart relation without transitivity, holding between an entity (the system) and another (the component), and assuming a design that structures the system. For an explicit pattern encoding design, see the 'designobject' pattern.\nThe componency pattern uses the transitive reduction logical pattern to preserve transitive on the superproperty from the partof pattern. In practice, the partof pattern acts here as the transitive reduction of the componency pattern."
     },
-    "attributes" : [ "allValues", "external", "object" ],
-    "id" : "113"
+    "attributes" : [ "external", "object", "allValues" ],
+    "id" : "114"
   }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/componency.owl#isComponentOf",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/componency.owl",
-    "range" : "27",
+    "range" : "26",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -2171,13 +2238,13 @@
       "IRI-based" : "isComponentOf",
       "en" : "is component of"
     },
-    "superproperty" : [ "72" ],
-    "domain" : "27",
+    "superproperty" : [ "73" ],
+    "domain" : "26",
     "comment" : {
       "undefined" : "The hasPart relation without transitivity, holding between an entity (the system) and another (the component), and assuming a design that structures the system. For an explicit pattern encoding design, see the 'designobject' pattern.\nThe componency pattern uses the transitive reduction logical pattern to preserve transitive on the superproperty from the partof pattern. In practice, the partof pattern acts here as the transitive reduction of the componency pattern."
     },
-    "attributes" : [ "allValues", "external", "object" ],
-    "id" : "114"
+    "attributes" : [ "external", "object", "allValues" ],
+    "id" : "115"
   }, {
     "iri" : "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#classifies",
     "baseIri" : "http://www.ontologydesignpatterns.org/cp/owl/classification.owl",
@@ -2186,8 +2253,8 @@
       "IRI-based" : "classifies",
       "undefined" : "classifies"
     },
-    "domain" : "5",
+    "domain" : "3",
     "attributes" : [ "external", "object" ],
-    "id" : "115"
+    "id" : "116"
   } ]
 }

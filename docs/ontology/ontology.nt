@@ -1,10 +1,10 @@
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl> <http://www.w3.org/2002/07/owl#versionIRI> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza/1.0.0> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl> <http://www.w3.org/2002/07/owl#versionIRI> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza/1.1.0> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl> <http://purl.org/dc/terms/description> "A pizza ontology built with OntoBoard from ontology design patterns, following the eXtreme Design methodology."@en .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl> <http://purl.org/dc/terms/title> "Pizza Ontology"@en .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl> <http://www.w3.org/2000/01/rdf-schema#label> "Pizza Ontology"@en .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl> <http://www.w3.org/2002/07/owl#versionInfo> "1.0.0" .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl> <http://www.w3.org/2002/07/owl#versionInfo> "1.1.0" .
 # 
 # 
 # #################################################################
@@ -16,6 +16,9 @@
 # 
 # http://purl.obolibrary.org/obo/IAO_0000115
 <http://purl.obolibrary.org/obo/IAO_0000115> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/contributor
+<http://purl.org/dc/terms/contributor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/dc/terms/created
 <http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -31,6 +34,18 @@
 # 
 # http://purl.org/dc/terms/title
 <http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 # 
 # 
 # 
@@ -176,23 +191,114 @@ _:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # http://www.ontologydesignpatterns.org/cp/owl/price.owl#Price
 <http://www.ontologydesignpatterns.org/cp/owl/price.owl#Price> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://www.ontologydesignpatterns.org/cp/owl/price.owl#Price> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
-_:genid3 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.w3.org/2002/07/owl#Thing> .
+_:genid3 <http://www.w3.org/2002/07/owl#cardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
 _:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency> .
 _:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <http://www.ontologydesignpatterns.org/cp/owl/price.owl#Price> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid4 .
-_:genid4 <http://www.w3.org/2002/07/owl#cardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency> .
+_:genid4 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> .
 _:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<http://www.ontologydesignpatterns.org/cp/owl/price.owl#Price> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
-_:genid5 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> .
-_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <http://www.ontologydesignpatterns.org/cp/owl/price.owl#Price> <http://www.w3.org/2000/01/rdf-schema#comment> "The amount of money expected, required, or given in payment for something." .
 <http://www.ontologydesignpatterns.org/cp/owl/price.owl#Price> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://www.ontologydesignpatterns.org/cp/owl/price.owl> .
 <http://www.ontologydesignpatterns.org/cp/owl/price.owl#Price> <http://www.w3.org/2000/01/rdf-schema#label> "Price"@en .
 # 
 # http://www.w3.org/2002/07/owl#Thing
 <http://www.w3.org/2002/07/owl#Thing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000
+<https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid6 .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid6 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid18 .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid8 .
+_:genid8 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid9 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid11 .
+_:genid11 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid12 .
+_:genid12 <http://www.w3.org/2002/07/owl#withRestrictions> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid14 .
+_:genid14 <http://www.w3.org/2001/XMLSchema#maxExclusive> "10.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid12 <http://www.w3.org/2002/07/owl#onDatatype> <http://www.w3.org/2001/XMLSchema#float> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+_:genid11 <http://www.w3.org/2002/07/owl#onProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid16 .
+_:genid16 <http://www.w3.org/2002/07/owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro> .
+_:genid16 <http://www.w3.org/2002/07/owl#onProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid8 <http://www.w3.org/2002/07/owl#onProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasPrice> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid21 .
+_:genid21 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid22 .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid22 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid30 .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid28 .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid23 .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid24 .
+_:genid24 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid25 .
+_:genid25 <http://www.w3.org/2002/07/owl#withRestrictions> _:genid26 .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid27 .
+_:genid27 <http://www.w3.org/2001/XMLSchema#maxExclusive> "10.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid25 <http://www.w3.org/2002/07/owl#onDatatype> <http://www.w3.org/2001/XMLSchema#float> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+_:genid24 <http://www.w3.org/2002/07/owl#onProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid29 .
+_:genid29 <http://www.w3.org/2002/07/owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro> .
+_:genid29 <http://www.w3.org/2002/07/owl#onProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid21 <http://www.w3.org/2002/07/owl#onProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasPrice> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> <http://purl.obolibrary.org/obo/IAO_0000115> "A pizza that has a menu price in euros whose value is less than 10."@en .
+<https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> <http://www.w3.org/2000/01/rdf-schema#label> "pizza under 10 euros"@en .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid19 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> .
+_:genid19 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2002/07/owl#equivalentClass> .
+_:genid19 <http://www.w3.org/2002/07/owl#annotatedTarget> _:genid6 .
+_:genid19 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid20 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> .
+_:genid20 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2000/01/rdf-schema#subClassOf> .
+_:genid20 <http://www.w3.org/2002/07/owl#annotatedTarget> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> .
+_:genid20 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid31 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> .
+_:genid31 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://purl.obolibrary.org/obo/IAO_0000115> .
+_:genid31 <http://www.w3.org/2002/07/owl#annotatedTarget> "A pizza that has a menu price in euros whose value is less than 10."@en .
+_:genid31 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid32 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> .
+_:genid32 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2000/01/rdf-schema#label> .
+_:genid32 <http://www.w3.org/2002/07/owl#annotatedTarget> "pizza under 10 euros"@en .
+_:genid32 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid5 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> .
+_:genid5 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> .
+_:genid5 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://www.w3.org/2002/07/owl#Class> .
+_:genid5 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -202,23 +308,23 @@ _:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid6 .
-_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-_:genid6 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid9 .
-_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
-_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid8 .
-_:genid8 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping> .
-_:genid8 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> .
-_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid33 .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid33 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid36 .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid34 .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid35 .
+_:genid35 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping> .
+_:genid35 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid10 .
-_:genid10 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping> .
-_:genid10 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid37 .
+_:genid37 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping> .
+_:genid37 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> <http://purl.obolibrary.org/obo/IAO_0000115> "Any pizza that has at least one cheese topping."@en .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> <http://www.w3.org/2000/01/rdf-schema#label> "cheesy pizza"@en .
 # 
@@ -240,20 +346,25 @@ _:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid11 .
-_:genid11 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping> .
-_:genid11 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid12 .
-_:genid12 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicySalamiTopping> .
-_:genid12 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid13 .
-_:genid13 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping> .
-_:genid13 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://purl.obolibrary.org/obo/IAO_0000115> "A named pizza topped with mozzarella, tomato, spicysalami."@en .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid38 .
+_:genid38 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping> .
+_:genid38 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid39 .
+_:genid39 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicySalamiTopping> .
+_:genid39 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid40 .
+_:genid40 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping> .
+_:genid40 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://purl.obolibrary.org/obo/IAO_0000115> "A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping."@en .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> <http://www.w3.org/2000/01/rdf-schema#label> "diavola"@en .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid41 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> .
+_:genid41 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://purl.obolibrary.org/obo/IAO_0000115> .
+_:genid41 <http://www.w3.org/2002/07/owl#annotatedTarget> "A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping."@en .
+_:genid41 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#DietCategory
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#DietCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -277,20 +388,25 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid14 .
-_:genid14 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping> .
-_:genid14 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid15 .
-_:genid15 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MushroomTopping> .
-_:genid15 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid16 .
-_:genid16 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping> .
-_:genid16 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://purl.obolibrary.org/obo/IAO_0000115> "A named pizza topped with mozzarella, tomato, mushroom."@en .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid42 .
+_:genid42 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping> .
+_:genid42 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid43 .
+_:genid43 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MushroomTopping> .
+_:genid43 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid44 .
+_:genid44 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping> .
+_:genid44 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://purl.obolibrary.org/obo/IAO_0000115> "A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping."@en .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> <http://www.w3.org/2000/01/rdf-schema#label> "funghi"@en .
+_:genid45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid45 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> .
+_:genid45 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://purl.obolibrary.org/obo/IAO_0000115> .
+_:genid45 <http://www.w3.org/2002/07/owl#annotatedTarget> "A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping."@en .
+_:genid45 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#GorgonzolaTopping
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#GorgonzolaTopping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -308,39 +424,49 @@ _:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid17 .
-_:genid17 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#HamTopping> .
-_:genid17 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid18 .
-_:genid18 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping> .
-_:genid18 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid19 .
-_:genid19 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PineappleTopping> .
-_:genid19 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid20 .
-_:genid20 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping> .
-_:genid20 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://purl.obolibrary.org/obo/IAO_0000115> "A named pizza topped with mozzarella, tomato, ham, pineapple."@en .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid46 .
+_:genid46 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#HamTopping> .
+_:genid46 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid47 .
+_:genid47 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping> .
+_:genid47 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid48 .
+_:genid48 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PineappleTopping> .
+_:genid48 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid49 .
+_:genid49 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping> .
+_:genid49 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid49 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://purl.obolibrary.org/obo/IAO_0000115> "A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping."@en .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> <http://www.w3.org/2000/01/rdf-schema#label> "hawaiian"@en .
+_:genid50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid50 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> .
+_:genid50 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://purl.obolibrary.org/obo/IAO_0000115> .
+_:genid50 <http://www.w3.org/2002/07/owl#annotatedTarget> "A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping."@en .
+_:genid50 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid21 .
-_:genid21 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping> .
-_:genid21 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid22 .
-_:genid22 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping> .
-_:genid22 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> <http://purl.obolibrary.org/obo/IAO_0000115> "A named pizza topped with mozzarella, tomato."@en .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid51 .
+_:genid51 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping> .
+_:genid51 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid52 .
+_:genid52 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping> .
+_:genid52 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid52 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> <http://purl.obolibrary.org/obo/IAO_0000115> "A named pizza that has a mozzarella topping and a tomato topping."@en .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> <http://www.w3.org/2000/01/rdf-schema#label> "margherita"@en .
+_:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid53 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> .
+_:genid53 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://purl.obolibrary.org/obo/IAO_0000115> .
+_:genid53 <http://www.w3.org/2002/07/owl#annotatedTarget> "A named pizza that has a mozzarella topping and a tomato topping."@en .
+_:genid53 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MeatTopping
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MeatTopping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -393,10 +519,10 @@ _:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.ontologydesignpatterns.org/cp/owl/componency.owl#Object> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid23 .
-_:genid23 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PizzaBase> .
-_:genid23 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasBase> .
-_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid54 .
+_:genid54 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PizzaBase> .
+_:genid54 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasBase> .
+_:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> <http://purl.obolibrary.org/obo/IAO_0000115> "An oven-baked flat bread with toppings."@en .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> <http://www.w3.org/2000/01/rdf-schema#label> "pizza"@en .
 # 
@@ -416,28 +542,33 @@ _:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid24 .
-_:genid24 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#FontinaTopping> .
-_:genid24 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid25 .
-_:genid25 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#GorgonzolaTopping> .
-_:genid25 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid26 .
-_:genid26 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping> .
-_:genid26 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid27 .
-_:genid27 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ParmesanTopping> .
-_:genid27 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid28 .
-_:genid28 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping> .
-_:genid28 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://purl.obolibrary.org/obo/IAO_0000115> "A named pizza topped with mozzarella, parmesan, gorgonzola, fontina, tomato."@en .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid55 .
+_:genid55 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#FontinaTopping> .
+_:genid55 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid56 .
+_:genid56 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#GorgonzolaTopping> .
+_:genid56 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid56 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid57 .
+_:genid57 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping> .
+_:genid57 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid57 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid58 .
+_:genid58 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ParmesanTopping> .
+_:genid58 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid58 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid59 .
+_:genid59 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping> .
+_:genid59 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid59 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://purl.obolibrary.org/obo/IAO_0000115> "A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping, a fontina topping and a tomato topping."@en .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> <http://www.w3.org/2000/01/rdf-schema#label> "quattro formaggi"@en .
+_:genid60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid60 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> .
+_:genid60 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://purl.obolibrary.org/obo/IAO_0000115> .
+_:genid60 <http://www.w3.org/2002/07/owl#annotatedTarget> "A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping, a fontina topping and a tomato topping."@en .
+_:genid60 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicinessLevel
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicinessLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -447,23 +578,23 @@ _:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid29 .
-_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-_:genid29 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid32 .
-_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid30 .
-_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid31 .
-_:genid31 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyTopping> .
-_:genid31 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> .
-_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid61 .
+_:genid61 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid61 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid64 .
+_:genid64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid62 .
+_:genid62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid63 .
+_:genid63 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyTopping> .
+_:genid63 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid63 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> .
+_:genid64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid33 .
-_:genid33 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyTopping> .
-_:genid33 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
-_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid65 .
+_:genid65 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyTopping> .
+_:genid65 <http://www.w3.org/2002/07/owl#onProperty> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping> .
+_:genid65 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza> <http://purl.obolibrary.org/obo/IAO_0000115> "Any pizza that has at least one spicy topping."@en .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza> <http://www.w3.org/2000/01/rdf-schema#label> "spicy pizza"@en .
 # 
@@ -542,8 +673,13 @@ _:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> "10.50"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> "10.5"^^<http://www.w3.org/2001/XMLSchema#float> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price> <http://www.w3.org/2000/01/rdf-schema#label> "diavola price"@en .
+_:genid66 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid66 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price> .
+_:genid66 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> .
+_:genid66 <http://www.w3.org/2002/07/owl#annotatedTarget> "10.5"^^<http://www.w3.org/2001/XMLSchema#float> .
+_:genid66 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_spicysalami
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_spicysalami> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
@@ -586,8 +722,13 @@ _:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> "9.50"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> "9.5"^^<http://www.w3.org/2001/XMLSchema#float> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price> <http://www.w3.org/2000/01/rdf-schema#label> "funghi price"@en .
+_:genid67 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid67 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price> .
+_:genid67 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> .
+_:genid67 <http://www.w3.org/2002/07/owl#annotatedTarget> "9.5"^^<http://www.w3.org/2001/XMLSchema#float> .
+_:genid67 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_tomato
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_tomato> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
@@ -630,8 +771,13 @@ _:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> "10.00"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> "10.0"^^<http://www.w3.org/2001/XMLSchema#float> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price> <http://www.w3.org/2000/01/rdf-schema#label> "hawaiian price"@en .
+_:genid68 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid68 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price> .
+_:genid68 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> .
+_:genid68 <http://www.w3.org/2002/07/owl#annotatedTarget> "10.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+_:genid68 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_tomato
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_tomato> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
@@ -663,8 +809,13 @@ _:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> "8.50"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> "8.5"^^<http://www.w3.org/2001/XMLSchema#float> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price> <http://www.w3.org/2000/01/rdf-schema#label> "margherita price"@en .
+_:genid69 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid69 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price> .
+_:genid69 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> .
+_:genid69 <http://www.w3.org/2002/07/owl#annotatedTarget> "8.5"^^<http://www.w3.org/2001/XMLSchema#float> .
+_:genid69 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_tomato
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_tomato> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
@@ -714,8 +865,13 @@ _:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro> .
-<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> "11.00"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> "11.0"^^<http://www.w3.org/2001/XMLSchema#float> .
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price> <http://www.w3.org/2000/01/rdf-schema#label> "quattro formaggi price"@en .
+_:genid70 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:genid70 <http://www.w3.org/2002/07/owl#annotatedSource> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price> .
+_:genid70 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> .
+_:genid70 <http://www.w3.org/2002/07/owl#annotatedTarget> "11.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+_:genid70 <http://purl.org/dc/terms/contributor> "OntoBoard assistant (anthropic claude-opus-5-5)" .
 # 
 # https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_tomato
 <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_tomato> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .

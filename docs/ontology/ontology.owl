@@ -12,12 +12,12 @@
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:classification="http://www.ontologydesignpatterns.org/cp/owl/classification.owl#">
     <owl:Ontology rdf:about="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl">
-        <owl:versionIRI rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza/1.0.0"/>
+        <owl:versionIRI rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza/1.1.0"/>
         <terms:description xml:lang="en">A pizza ontology built with OntoBoard from ontology design patterns, following the eXtreme Design methodology.</terms:description>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <terms:title xml:lang="en">Pizza Ontology</terms:title>
         <rdfs:label xml:lang="en">Pizza Ontology</rdfs:label>
-        <owl:versionInfo>1.0.0</owl:versionInfo>
+        <owl:versionInfo>1.1.0</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -38,6 +38,13 @@
 
 
     <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/contributor -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
     
 
 
@@ -73,6 +80,25 @@
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
     
 
 
@@ -319,12 +345,6 @@ The componency pattern uses the transitive reduction logical pattern to preserve
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency"/>
                 <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -345,6 +365,109 @@ The componency pattern uses the transitive reduction logical pattern to preserve
 
 
     <owl:Class rdf:about="http://www.w3.org/2002/07/owl#Thing"/>
+    
+
+
+    <!-- https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000 -->
+
+
+    <owl:Class rdf:about="https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000">
+        <owl:equivalentClass rdf:nodeID="genid6"/>
+        <rdfs:subClassOf rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasPrice"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency"/>
+                                <owl:hasValue rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"/>
+                            </owl:Restriction>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"/>
+                                <owl:someValuesFrom>
+                                    <rdfs:Datatype>
+                                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+                                        <owl:withRestrictions rdf:parseType="Collection">
+                                            <rdf:Description>
+                                                <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#float">10.0</xsd:maxExclusive>
+                                            </rdf:Description>
+                                        </owl:withRestrictions>
+                                    </rdfs:Datatype>
+                                </owl:someValuesFrom>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A pizza that has a menu price in euros whose value is less than 10.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">pizza under 10 euros</rdfs:label>
+    </owl:Class>
+    <owl:Class rdf:nodeID="genid6">
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasPrice"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency"/>
+                                <owl:hasValue rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"/>
+                            </owl:Restriction>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"/>
+                                <owl:someValuesFrom>
+                                    <rdfs:Datatype>
+                                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+                                        <owl:withRestrictions rdf:parseType="Collection">
+                                            <rdf:Description>
+                                                <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#float">10.0</xsd:maxExclusive>
+                                            </rdf:Description>
+                                        </owl:withRestrictions>
+                                    </rdfs:Datatype>
+                                </owl:someValuesFrom>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </owl:intersectionOf>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2002/07/owl#equivalentClass"/>
+        <owl:annotatedTarget rdf:nodeID="genid6"/>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza"/>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A pizza that has a menu price in euros whose value is less than 10.</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget xml:lang="en">pizza under 10 euros</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#type"/>
+        <owl:annotatedTarget rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
     
 
 
@@ -435,9 +558,15 @@ The componency pattern uses the transitive reduction logical pattern to preserve
                 <owl:someValuesFrom rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">A named pizza topped with mozzarella, tomato, spicysalami.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping.</obo:IAO_0000115>
         <rdfs:label xml:lang="en">diavola</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping.</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
     
 
 
@@ -498,9 +627,15 @@ The componency pattern uses the transitive reduction logical pattern to preserve
                 <owl:someValuesFrom rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">A named pizza topped with mozzarella, tomato, mushroom.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping.</obo:IAO_0000115>
         <rdfs:label xml:lang="en">funghi</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping.</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
     
 
 
@@ -556,9 +691,15 @@ The componency pattern uses the transitive reduction logical pattern to preserve
                 <owl:someValuesFrom rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">A named pizza topped with mozzarella, tomato, ham, pineapple.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping.</obo:IAO_0000115>
         <rdfs:label xml:lang="en">hawaiian</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping.</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
     
 
 
@@ -580,9 +721,15 @@ The componency pattern uses the transitive reduction logical pattern to preserve
                 <owl:someValuesFrom rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">A named pizza topped with mozzarella, tomato.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">A named pizza that has a mozzarella topping and a tomato topping.</obo:IAO_0000115>
         <rdfs:label xml:lang="en">margherita</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A named pizza that has a mozzarella topping and a tomato topping.</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
     
 
 
@@ -749,9 +896,15 @@ The componency pattern uses the transitive reduction logical pattern to preserve
                 <owl:someValuesFrom rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">A named pizza topped with mozzarella, parmesan, gorgonzola, fontina, tomato.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping, a fontina topping and a tomato topping.</obo:IAO_0000115>
         <rdfs:label xml:lang="en">quattro formaggi</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping, a fontina topping and a tomato topping.</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
     
 
 
@@ -924,9 +1077,15 @@ The componency pattern uses the transitive reduction logical pattern to preserve
     <owl:NamedIndividual rdf:about="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price">
         <rdf:type rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"/>
         <price:hasCurrency rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"/>
-        <price:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10.50</price:hasValue>
+        <price:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#float">10.5</price:hasValue>
         <rdfs:label xml:lang="en">diavola price</rdfs:label>
     </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price"/>
+        <owl:annotatedProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"/>
+        <owl:annotatedTarget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">10.5</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
     
 
 
@@ -1003,9 +1162,15 @@ The componency pattern uses the transitive reduction logical pattern to preserve
     <owl:NamedIndividual rdf:about="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price">
         <rdf:type rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"/>
         <price:hasCurrency rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"/>
-        <price:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9.50</price:hasValue>
+        <price:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#float">9.5</price:hasValue>
         <rdfs:label xml:lang="en">funghi price</rdfs:label>
     </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price"/>
+        <owl:annotatedProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"/>
+        <owl:annotatedTarget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">9.5</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
     
 
 
@@ -1082,9 +1247,15 @@ The componency pattern uses the transitive reduction logical pattern to preserve
     <owl:NamedIndividual rdf:about="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price">
         <rdf:type rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"/>
         <price:hasCurrency rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"/>
-        <price:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10.00</price:hasValue>
+        <price:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#float">10.0</price:hasValue>
         <rdfs:label xml:lang="en">hawaiian price</rdfs:label>
     </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price"/>
+        <owl:annotatedProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"/>
+        <owl:annotatedTarget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">10.0</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
     
 
 
@@ -1140,9 +1311,15 @@ The componency pattern uses the transitive reduction logical pattern to preserve
     <owl:NamedIndividual rdf:about="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price">
         <rdf:type rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"/>
         <price:hasCurrency rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"/>
-        <price:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.50</price:hasValue>
+        <price:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#float">8.5</price:hasValue>
         <rdfs:label xml:lang="en">margherita price</rdfs:label>
     </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price"/>
+        <owl:annotatedProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"/>
+        <owl:annotatedTarget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">8.5</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
     
 
 
@@ -1231,9 +1408,15 @@ The componency pattern uses the transitive reduction logical pattern to preserve
     <owl:NamedIndividual rdf:about="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price">
         <rdf:type rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"/>
         <price:hasCurrency rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"/>
-        <price:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.00</price:hasValue>
+        <price:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#float">11.0</price:hasValue>
         <rdfs:label xml:lang="en">quattro formaggi price</rdfs:label>
     </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price"/>
+        <owl:annotatedProperty rdf:resource="http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"/>
+        <owl:annotatedTarget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">11.0</owl:annotatedTarget>
+        <terms:contributor>OntoBoard assistant (anthropic claude-opus-5-5)</terms:contributor>
+    </owl:Axiom>
     
 
 

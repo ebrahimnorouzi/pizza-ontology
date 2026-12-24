@@ -8,94 +8,54 @@
     "@id" : "http://www.ontologydesignpatterns.org/cp/owl/componency.owl#hasComponent"
   } ]
 }, {
-  "@id" : "_:genid10",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping"
-  } ]
-}, {
   "@id" : "_:genid11",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+    "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping"
+    "@id" : "_:genid12"
   } ]
 }, {
   "@id" : "_:genid12",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#onDatatype" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#float"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicySalamiTopping"
-  } ]
-}, {
-  "@id" : "_:genid13",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"
+  "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
+    "@list" : [ {
+      "@id" : "_:genid14"
+    } ]
   } ]
 }, {
   "@id" : "_:genid14",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping"
-  } ]
-}, {
-  "@id" : "_:genid15",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MushroomTopping"
+  "http://www.w3.org/2001/XMLSchema#maxExclusive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "10.0"
   } ]
 }, {
   "@id" : "_:genid16",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"
-  } ]
-}, {
-  "@id" : "_:genid17",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#HamTopping"
-  } ]
-}, {
-  "@id" : "_:genid18",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping"
+    "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency"
   } ]
 }, {
   "@id" : "_:genid19",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PineappleTopping"
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#equivalentClass"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid6"
   } ]
 }, {
   "@id" : "_:genid2",
@@ -108,124 +68,77 @@
   } ]
 }, {
   "@id" : "_:genid20",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza"
   } ]
 }, {
   "@id" : "_:genid21",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+    "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasPrice"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping"
+    "@id" : "_:genid22"
   } ]
 }, {
   "@id" : "_:genid22",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"
-  } ]
-}, {
-  "@id" : "_:genid23",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasBase"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PizzaBase"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"
+    }, {
+      "@id" : "_:genid29"
+    }, {
+      "@id" : "_:genid24"
+    } ]
   } ]
 }, {
   "@id" : "_:genid24",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+    "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#FontinaTopping"
+    "@id" : "_:genid25"
   } ]
 }, {
   "@id" : "_:genid25",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#onDatatype" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#float"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#GorgonzolaTopping"
-  } ]
-}, {
-  "@id" : "_:genid26",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping"
-  } ]
-}, {
-  "@id" : "_:genid27",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ParmesanTopping"
-  } ]
-}, {
-  "@id" : "_:genid28",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"
-  } ]
-}, {
-  "@id" : "_:genid29",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+  "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
     "@list" : [ {
-      "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza"
-    }, {
-      "@id" : "_:genid31"
+      "@id" : "_:genid27"
     } ]
   } ]
 }, {
-  "@id" : "_:genid3",
+  "@id" : "_:genid27",
+  "http://www.w3.org/2001/XMLSchema#maxExclusive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "10.0"
+  } ]
+}, {
+  "@id" : "_:genid29",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"
+  } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2002/07/owl#Thing"
   } ]
 }, {
-  "@id" : "_:genid31",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyTopping"
-  } ]
-}, {
-  "@id" : "_:genid33",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyTopping"
-  } ]
-}, {
-  "@id" : "_:genid4",
+  "@id" : "_:genid3",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -235,7 +148,85 @@
     "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency"
   } ]
 }, {
-  "@id" : "_:genid5",
+  "@id" : "_:genid31",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A pizza that has a menu price in euros whose value is less than 10."
+  } ]
+}, {
+  "@id" : "_:genid32",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "pizza under 10 euros"
+  } ]
+}, {
+  "@id" : "_:genid33",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza"
+    }, {
+      "@id" : "_:genid35"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid35",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping"
+  } ]
+}, {
+  "@id" : "_:genid37",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping"
+  } ]
+}, {
+  "@id" : "_:genid38",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping"
+  } ]
+}, {
+  "@id" : "_:genid39",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicySalamiTopping"
+  } ]
+}, {
+  "@id" : "_:genid4",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -243,6 +234,229 @@
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"
+  } ]
+}, {
+  "@id" : "_:genid40",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"
+  } ]
+}, {
+  "@id" : "_:genid41",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping."
+  } ]
+}, {
+  "@id" : "_:genid42",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping"
+  } ]
+}, {
+  "@id" : "_:genid43",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MushroomTopping"
+  } ]
+}, {
+  "@id" : "_:genid44",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"
+  } ]
+}, {
+  "@id" : "_:genid45",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping."
+  } ]
+}, {
+  "@id" : "_:genid46",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#HamTopping"
+  } ]
+}, {
+  "@id" : "_:genid47",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping"
+  } ]
+}, {
+  "@id" : "_:genid48",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PineappleTopping"
+  } ]
+}, {
+  "@id" : "_:genid49",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"
+  } ]
+}, {
+  "@id" : "_:genid5",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Class"
+  } ]
+}, {
+  "@id" : "_:genid50",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping."
+  } ]
+}, {
+  "@id" : "_:genid51",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping"
+  } ]
+}, {
+  "@id" : "_:genid52",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"
+  } ]
+}, {
+  "@id" : "_:genid53",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A named pizza that has a mozzarella topping and a tomato topping."
+  } ]
+}, {
+  "@id" : "_:genid54",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasBase"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PizzaBase"
+  } ]
+}, {
+  "@id" : "_:genid55",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#FontinaTopping"
+  } ]
+}, {
+  "@id" : "_:genid56",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#GorgonzolaTopping"
+  } ]
+}, {
+  "@id" : "_:genid57",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping"
+  } ]
+}, {
+  "@id" : "_:genid58",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ParmesanTopping"
+  } ]
+}, {
+  "@id" : "_:genid59",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping"
   } ]
 }, {
   "@id" : "_:genid6",
@@ -255,16 +469,155 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid8",
+  "@id" : "_:genid60",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping, a fontina topping and a tomato topping."
+  } ]
+}, {
+  "@id" : "_:genid61",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza"
+    }, {
+      "@id" : "_:genid63"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid63",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyTopping"
+  } ]
+}, {
+  "@id" : "_:genid65",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyTopping"
+  } ]
+}, {
+  "@id" : "_:genid66",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "10.5"
+  } ]
+}, {
+  "@id" : "_:genid67",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "9.5"
+  } ]
+}, {
+  "@id" : "_:genid68",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "10.0"
+  } ]
+}, {
+  "@id" : "_:genid69",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "8.5"
+  } ]
+}, {
+  "@id" : "_:genid70",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "11.0"
+  } ]
+}, {
+  "@id" : "_:genid8",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasPrice"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid9"
+  } ]
+}, {
+  "@id" : "_:genid9",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"
+    }, {
+      "@id" : "_:genid16"
+    }, {
+      "@id" : "_:genid11"
+    } ]
   } ]
 }, {
   "@id" : "http://purl.obolibrary.org/obo/IAO_0000115",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/contributor",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/created",
@@ -432,8 +785,6 @@
     "@id" : "_:genid3"
   }, {
     "@id" : "_:genid4"
-  }, {
-    "@id" : "_:genid5"
   } ]
 }, {
   "@id" : "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency",
@@ -497,8 +848,30 @@
     "@value" : "is price of"
   } ]
 }, {
+  "@id" : "http://www.w3.org/2001/XMLSchema#date",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
+}, {
   "@id" : "http://www.w3.org/2002/07/owl#Thing",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@language" : "en",
+    "@value" : "A pizza that has a menu price in euros whose value is less than 10."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "pizza under 10 euros"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza"
+  }, {
+    "@id" : "_:genid21"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid6"
+  } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
@@ -518,10 +891,10 @@
     "@value" : "Pizza Ontology"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza/1.0.0"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza/1.1.0"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "1.0.0"
+    "@value" : "1.1.0"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping",
@@ -551,10 +924,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza"
   }, {
-    "@id" : "_:genid10"
+    "@id" : "_:genid37"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid6"
+    "@id" : "_:genid33"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ChiliPepperTopping",
@@ -591,7 +964,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "A named pizza topped with mozzarella, tomato, spicysalami."
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -604,11 +977,11 @@
   }, {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza"
   }, {
-    "@id" : "_:genid11"
+    "@id" : "_:genid38"
   }, {
-    "@id" : "_:genid12"
+    "@id" : "_:genid39"
   }, {
-    "@id" : "_:genid13"
+    "@id" : "_:genid40"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#DietCategory",
@@ -657,7 +1030,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "A named pizza topped with mozzarella, tomato, mushroom."
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -668,11 +1041,11 @@
   }, {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza"
   }, {
-    "@id" : "_:genid14"
+    "@id" : "_:genid42"
   }, {
-    "@id" : "_:genid15"
+    "@id" : "_:genid43"
   }, {
-    "@id" : "_:genid16"
+    "@id" : "_:genid44"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#GorgonzolaTopping",
@@ -707,7 +1080,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "A named pizza topped with mozzarella, tomato, ham, pineapple."
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -718,20 +1091,20 @@
   }, {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza"
   }, {
-    "@id" : "_:genid17"
+    "@id" : "_:genid46"
   }, {
-    "@id" : "_:genid18"
+    "@id" : "_:genid47"
   }, {
-    "@id" : "_:genid19"
+    "@id" : "_:genid48"
   }, {
-    "@id" : "_:genid20"
+    "@id" : "_:genid49"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "A named pizza topped with mozzarella, tomato."
+    "@value" : "A named pizza that has a mozzarella topping and a tomato topping."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -742,9 +1115,9 @@
   }, {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza"
   }, {
-    "@id" : "_:genid21"
+    "@id" : "_:genid51"
   }, {
-    "@id" : "_:genid22"
+    "@id" : "_:genid52"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MeatTopping",
@@ -872,7 +1245,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.ontologydesignpatterns.org/cp/owl/componency.owl#Object"
   }, {
-    "@id" : "_:genid23"
+    "@id" : "_:genid54"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PizzaBase",
@@ -907,7 +1280,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "A named pizza topped with mozzarella, parmesan, gorgonzola, fontina, tomato."
+    "@value" : "A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping, a fontina topping and a tomato topping."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -918,15 +1291,15 @@
   }, {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza"
   }, {
-    "@id" : "_:genid24"
+    "@id" : "_:genid55"
   }, {
-    "@id" : "_:genid25"
+    "@id" : "_:genid56"
   }, {
-    "@id" : "_:genid26"
+    "@id" : "_:genid57"
   }, {
-    "@id" : "_:genid27"
+    "@id" : "_:genid58"
   }, {
-    "@id" : "_:genid28"
+    "@id" : "_:genid59"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicinessLevel",
@@ -956,10 +1329,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza"
   }, {
-    "@id" : "_:genid33"
+    "@id" : "_:genid65"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid29"
+    "@id" : "_:genid61"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicySalamiTopping",
@@ -1146,8 +1519,8 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"
   } ],
   "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "10.50"
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "10.5"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"
@@ -1241,8 +1614,8 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"
   } ],
   "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "9.50"
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "9.5"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"
@@ -1336,8 +1709,8 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"
   } ],
   "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "10.00"
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "10.0"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"
@@ -1409,8 +1782,8 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"
   } ],
   "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "8.50"
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "8.5"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"
@@ -1518,8 +1891,8 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro"
   } ],
   "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "11.00"
+    "@type" : "http://www.w3.org/2001/XMLSchema#float",
+    "@value" : "11.0"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice"

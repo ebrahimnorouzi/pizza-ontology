@@ -5,6 +5,8 @@ theme: readthedocs
 # is still published, but is reachable only by its URL.
 nav:
   - Home: index.md
+  - Requirements: xd/requirements.md
+  - Questions answered: cq/answers.md
   - Editing: editing.md
   - Releases: release.md
   - Ontology documentation: ontology/index-en.html

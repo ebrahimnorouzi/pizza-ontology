@@ -1,0 +1,8 @@
+# CQ7 by the class: which pizzas on the menu are a 'pizza under 10 euros'?
+# Nobody asserted it: the reasoner concludes it from each price. It needs a reasoner that reads
+# datatype facets, such as HermiT; ELK does not.
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?pizza WHERE {
+  ?item rdf:type <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> ; rdfs:label ?pizza .
+} ORDER BY ?pizza

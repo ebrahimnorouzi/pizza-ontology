@@ -11,7 +11,10 @@ under them. This project numbers its releases semantically: `MAJOR.MINOR.PATCH`.
    shape this project's releases have, `<ontbase>/<version>` -
    `https://ebrahimnorouzi.github.io/pizza-ontology/pizza/<version>`. It runs ODK's `make clean` and `prepare_release`, which build the
    release files and put them at the top of the repository, `pizza.owl` among them, and copies
-   them to `releases/<version>/`, with `CHANGES.md` from the second release on.
+   them to `releases/<version>/`, with `CHANGES.md` from the second release on, and
+   `RELEASE.md`, the release's record and its tag's message. Keep the reasoner it offers, the
+   project's own: HermiT (`reasoner:` in `src/ontology/pizza-odk.yaml`), since ELK does not read
+   the prices' datatype.
 4. It then shows the git commands it is about to run, and runs them when you agree: the release
    files are committed - ODK keeps them out of git until then - and the commit is tagged
    `v<version>`.
