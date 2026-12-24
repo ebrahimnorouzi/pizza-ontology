@@ -23,6 +23,7 @@ Declaration(Class(classification:Concept))
 Declaration(Class(<http://www.ontologydesignpatterns.org/cp/owl/componency.owl#Object>))
 Declaration(Class(price:Currency))
 Declaration(Class(price:Price))
+Declaration(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") Class(<https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000>))
 Declaration(Class(:CheeseTopping))
 Declaration(Class(:CheesyPizza))
 Declaration(Class(:ChiliPepperTopping))
@@ -99,9 +100,11 @@ Declaration(NamedIndividual(:menu_quattro_formaggi_tomato))
 Declaration(NamedIndividual(:mild))
 Declaration(NamedIndividual(:vegetarian))
 Declaration(AnnotationProperty(obo:IAO_0000115))
+Declaration(AnnotationProperty(dcterms:contributor))
 Declaration(AnnotationProperty(dcterms:description))
 Declaration(AnnotationProperty(dcterms:license))
 Declaration(AnnotationProperty(dcterms:title))
+Declaration(Datatype(xsd:date))
 
 ############################
 #   Object Properties
@@ -130,6 +133,13 @@ ObjectPropertyRange(:hasTopping :PizzaTopping)
 #   Classes
 ############################
 
+# Class: <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> (pizza under 10 euros)
+
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> "A pizza that has a menu price in euros whose value is less than 10."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") rdfs:label <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> "pizza under 10 euros"@en)
+EquivalentClasses(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> ObjectIntersectionOf(:Pizza ObjectSomeValuesFrom(price:hasPrice ObjectIntersectionOf(:MenuPrice ObjectHasValue(price:hasCurrency :euro) DataSomeValuesFrom(price:hasValue DatatypeRestriction(xsd:float xsd:maxExclusive "10.0"^^xsd:float))))))
+SubClassOf(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> :Pizza)
+
 # Class: :CheeseTopping (cheese topping)
 
 AnnotationAssertion(obo:IAO_0000115 :CheeseTopping "A pizza topping made of cheese."@en)
@@ -157,7 +167,7 @@ SubClassOf(:DeepPanBase :PizzaBase)
 
 # Class: :Diavola (diavola)
 
-AnnotationAssertion(obo:IAO_0000115 :Diavola "A named pizza topped with mozzarella, tomato, spicysalami."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 :Diavola "A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping."@en)
 AnnotationAssertion(rdfs:label :Diavola "diavola"@en)
 SubClassOf(:Diavola :NamedPizza)
 SubClassOf(:Diavola ObjectSomeValuesFrom(:hasTopping :MozzarellaTopping))
@@ -184,7 +194,7 @@ SubClassOf(:FruitTopping :PizzaTopping)
 
 # Class: :Funghi (funghi)
 
-AnnotationAssertion(obo:IAO_0000115 :Funghi "A named pizza topped with mozzarella, tomato, mushroom."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 :Funghi "A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping."@en)
 AnnotationAssertion(rdfs:label :Funghi "funghi"@en)
 SubClassOf(:Funghi :NamedPizza)
 SubClassOf(:Funghi ObjectSomeValuesFrom(:hasTopping :MozzarellaTopping))
@@ -205,7 +215,7 @@ SubClassOf(:HamTopping :MeatTopping)
 
 # Class: :Hawaiian (hawaiian)
 
-AnnotationAssertion(obo:IAO_0000115 :Hawaiian "A named pizza topped with mozzarella, tomato, ham, pineapple."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 :Hawaiian "A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping."@en)
 AnnotationAssertion(rdfs:label :Hawaiian "hawaiian"@en)
 SubClassOf(:Hawaiian :NamedPizza)
 SubClassOf(:Hawaiian ObjectSomeValuesFrom(:hasTopping :HamTopping))
@@ -215,7 +225,7 @@ SubClassOf(:Hawaiian ObjectSomeValuesFrom(:hasTopping :TomatoTopping))
 
 # Class: :Margherita (margherita)
 
-AnnotationAssertion(obo:IAO_0000115 :Margherita "A named pizza topped with mozzarella, tomato."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 :Margherita "A named pizza that has a mozzarella topping and a tomato topping."@en)
 AnnotationAssertion(rdfs:label :Margherita "margherita"@en)
 SubClassOf(:Margherita :NamedPizza)
 SubClassOf(:Margherita ObjectSomeValuesFrom(:hasTopping :MozzarellaTopping))
@@ -290,7 +300,7 @@ SubClassOf(:PizzaTopping <http://www.ontologydesignpatterns.org/cp/owl/componenc
 
 # Class: :QuattroFormaggi (quattro formaggi)
 
-AnnotationAssertion(obo:IAO_0000115 :QuattroFormaggi "A named pizza topped with mozzarella, parmesan, gorgonzola, fontina, tomato."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 :QuattroFormaggi "A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping, a fontina topping and a tomato topping."@en)
 AnnotationAssertion(rdfs:label :QuattroFormaggi "quattro formaggi"@en)
 SubClassOf(:QuattroFormaggi :NamedPizza)
 SubClassOf(:QuattroFormaggi ObjectSomeValuesFrom(:hasTopping :FontinaTopping))
@@ -383,7 +393,7 @@ ClassAssertion(:MozzarellaTopping :menu_diavola_mozzarella)
 AnnotationAssertion(rdfs:label :menu_diavola_price "diavola price"@en)
 ClassAssertion(:MenuPrice :menu_diavola_price)
 ObjectPropertyAssertion(price:hasCurrency :menu_diavola_price :euro)
-DataPropertyAssertion(price:hasValue :menu_diavola_price "10.50"^^xsd:decimal)
+DataPropertyAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") price:hasValue :menu_diavola_price "10.5"^^xsd:float)
 
 # Individual: :menu_diavola_spicysalami (diavola spicysalami)
 
@@ -427,7 +437,7 @@ ClassAssertion(:MushroomTopping :menu_funghi_mushroom)
 AnnotationAssertion(rdfs:label :menu_funghi_price "funghi price"@en)
 ClassAssertion(:MenuPrice :menu_funghi_price)
 ObjectPropertyAssertion(price:hasCurrency :menu_funghi_price :euro)
-DataPropertyAssertion(price:hasValue :menu_funghi_price "9.50"^^xsd:decimal)
+DataPropertyAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") price:hasValue :menu_funghi_price "9.5"^^xsd:float)
 
 # Individual: :menu_funghi_tomato (funghi tomato)
 
@@ -471,7 +481,7 @@ ClassAssertion(:PineappleTopping :menu_hawaiian_pineapple)
 AnnotationAssertion(rdfs:label :menu_hawaiian_price "hawaiian price"@en)
 ClassAssertion(:MenuPrice :menu_hawaiian_price)
 ObjectPropertyAssertion(price:hasCurrency :menu_hawaiian_price :euro)
-DataPropertyAssertion(price:hasValue :menu_hawaiian_price "10.00"^^xsd:decimal)
+DataPropertyAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") price:hasValue :menu_hawaiian_price "10.0"^^xsd:float)
 
 # Individual: :menu_hawaiian_tomato (hawaiian tomato)
 
@@ -504,7 +514,7 @@ ClassAssertion(:MozzarellaTopping :menu_margherita_mozzarella)
 AnnotationAssertion(rdfs:label :menu_margherita_price "margherita price"@en)
 ClassAssertion(:MenuPrice :menu_margherita_price)
 ObjectPropertyAssertion(price:hasCurrency :menu_margherita_price :euro)
-DataPropertyAssertion(price:hasValue :menu_margherita_price "8.50"^^xsd:decimal)
+DataPropertyAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") price:hasValue :menu_margherita_price "8.5"^^xsd:float)
 
 # Individual: :menu_margherita_tomato (margherita tomato)
 
@@ -555,7 +565,7 @@ ClassAssertion(:ParmesanTopping :menu_quattro_formaggi_parmesan)
 AnnotationAssertion(rdfs:label :menu_quattro_formaggi_price "quattro formaggi price"@en)
 ClassAssertion(:MenuPrice :menu_quattro_formaggi_price)
 ObjectPropertyAssertion(price:hasCurrency :menu_quattro_formaggi_price :euro)
-DataPropertyAssertion(price:hasValue :menu_quattro_formaggi_price "11.00"^^xsd:decimal)
+DataPropertyAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") price:hasValue :menu_quattro_formaggi_price "11.0"^^xsd:float)
 
 # Individual: :menu_quattro_formaggi_tomato (quattro formaggi tomato)
 

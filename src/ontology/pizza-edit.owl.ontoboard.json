@@ -1,0 +1,523 @@
+{
+  "version" : 1,
+  "ontologyIri" : "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl",
+  "onCanvas" : [ "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#Concept", "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#isClassifiedBy", "http://www.ontologydesignpatterns.org/cp/owl/componency.owl#Object", "http://www.ontologydesignpatterns.org/cp/owl/componency.owl#hasComponent", "http://www.ontologydesignpatterns.org/cp/owl/price.owl#Currency", "http://www.ontologydesignpatterns.org/cp/owl/price.owl#Price", "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency", "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasPrice", "http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ChiliPepperTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#DeepPanBase", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#DietCategory", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#FontinaTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#FruitTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#GorgonzolaTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#HamTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MeatTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MushroomTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#OliveTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ParmesanTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PineappleTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PizzaBase", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PizzaTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicinessLevel", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicySalamiTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ThinAndCrispyBase", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#VegetableTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasBase", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hasTopping", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hot", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_base", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_mozzarella", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_spicysalami", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_tomato", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_base", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_mozzarella", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_mushroom", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_tomato", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_base", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_ham", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_mozzarella", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_pineapple", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_tomato", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_base", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_mozzarella", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_tomato", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_base", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_fontina", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_gorgonzola", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_mozzarella", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_parmesan", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_tomato", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#mild", "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#vegetarian", "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#Entity", "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#classifies", "http://www.ontologydesignpatterns.org/cp/owl/componency.owl#isComponentOf", "http://www.ontologydesignpatterns.org/cp/owl/partof.owl#hasPart", "http://www.ontologydesignpatterns.org/cp/owl/partof.owl#isPartOf", "http://www.ontologydesignpatterns.org/cp/owl/price.owl#isPriceOf", "https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000" ],
+  "nodes" : {
+    "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#Concept" : {
+      "x" : 100.0,
+      "y" : 140.0,
+      "w" : 200.0,
+      "h" : 40.0
+    },
+    "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#Entity" : {
+      "x" : 100.0,
+      "y" : 340.0,
+      "w" : 180.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#DietCategory" : {
+      "x" : 140.0,
+      "y" : 220.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicinessLevel" : {
+      "x" : 140.0,
+      "y" : 280.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "http://www.ontologydesignpatterns.org/cp/owl/componency.owl#Object" : {
+      "x" : 100.0,
+      "y" : 560.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheeseTopping" : {
+      "x" : 920.0,
+      "y" : 720.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#CheesyPizza" : {
+      "x" : 180.0,
+      "y" : 1100.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ChiliPepperTopping" : {
+      "x" : 1320.0,
+      "y" : 1000.0,
+      "w" : 200.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#DeepPanBase" : {
+      "x" : 560.0,
+      "y" : 720.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola" : {
+      "x" : 220.0,
+      "y" : 800.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#FontinaTopping" : {
+      "x" : 960.0,
+      "y" : 800.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#FruitTopping" : {
+      "x" : 920.0,
+      "y" : 1040.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi" : {
+      "x" : 220.0,
+      "y" : 860.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#GorgonzolaTopping" : {
+      "x" : 960.0,
+      "y" : 860.0,
+      "w" : 200.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#HamTopping" : {
+      "x" : 1320.0,
+      "y" : 800.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian" : {
+      "x" : 220.0,
+      "y" : 920.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita" : {
+      "x" : 220.0,
+      "y" : 980.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MeatTopping" : {
+      "x" : 1280.0,
+      "y" : 720.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MozzarellaTopping" : {
+      "x" : 960.0,
+      "y" : 920.0,
+      "w" : 180.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MushroomTopping" : {
+      "x" : 1680.0,
+      "y" : 800.0,
+      "w" : 180.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#NamedPizza" : {
+      "x" : 180.0,
+      "y" : 720.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#OliveTopping" : {
+      "x" : 1680.0,
+      "y" : 860.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ParmesanTopping" : {
+      "x" : 960.0,
+      "y" : 980.0,
+      "w" : 180.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PineappleTopping" : {
+      "x" : 960.0,
+      "y" : 1120.0,
+      "w" : 180.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza" : {
+      "x" : 140.0,
+      "y" : 640.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PizzaBase" : {
+      "x" : 520.0,
+      "y" : 640.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#PizzaTopping" : {
+      "x" : 880.0,
+      "y" : 640.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi" : {
+      "x" : 220.0,
+      "y" : 1040.0,
+      "w" : 180.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyPizza" : {
+      "x" : 180.0,
+      "y" : 1160.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicySalamiTopping" : {
+      "x" : 1320.0,
+      "y" : 860.0,
+      "w" : 200.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#SpicyTopping" : {
+      "x" : 1280.0,
+      "y" : 920.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#ThinAndCrispyBase" : {
+      "x" : 560.0,
+      "y" : 780.0,
+      "w" : 200.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#TomatoTopping" : {
+      "x" : 1680.0,
+      "y" : 920.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#VegetableTopping" : {
+      "x" : 1640.0,
+      "y" : 720.0,
+      "w" : 180.0,
+      "h" : 40.0
+    },
+    "http://www.ontologydesignpatterns.org/cp/owl/price.owl#Currency" : {
+      "x" : 100.0,
+      "y" : 1380.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "http://www.ontologydesignpatterns.org/cp/owl/price.owl#Price" : {
+      "x" : 100.0,
+      "y" : 1440.0,
+      "w" : 160.0,
+      "h" : 80.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice" : {
+      "x" : 140.0,
+      "y" : 1560.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#hot" : {
+      "x" : 375.0,
+      "y" : 2604.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "lit|f7295f6d6a3e" : {
+      "x" : 730.0,
+      "y" : 2736.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "lit|c1c9879c54b3" : {
+      "x" : 60.0,
+      "y" : 2888.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "lit|4c468348d84d" : {
+      "x" : 395.0,
+      "y" : 2472.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_mozzarella" : {
+      "x" : 710.0,
+      "y" : 2508.0,
+      "w" : 300.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#mild" : {
+      "x" : 710.0,
+      "y" : 2148.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_base" : {
+      "x" : 375.0,
+      "y" : 2092.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_base" : {
+      "x" : 710.0,
+      "y" : 2280.0,
+      "w" : 240.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_mozzarella" : {
+      "x" : 375.0,
+      "y" : 2244.0,
+      "w" : 240.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_parmesan" : {
+      "x" : 710.0,
+      "y" : 2584.0,
+      "w" : 280.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi" : {
+      "x" : 40.0,
+      "y" : 2508.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_mozzarella" : {
+      "x" : 40.0,
+      "y" : 2660.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_tomato" : {
+      "x" : 710.0,
+      "y" : 2792.0,
+      "w" : 260.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price" : {
+      "x" : 710.0,
+      "y" : 2660.0,
+      "w" : 260.0,
+      "h" : 60.0
+    },
+    "lit|2ae84d413b6d" : {
+      "x" : 60.0,
+      "y" : 2244.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian" : {
+      "x" : 375.0,
+      "y" : 2016.0,
+      "w" : 200.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola" : {
+      "x" : 40.0,
+      "y" : 1940.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_tomato" : {
+      "x" : 40.0,
+      "y" : 2376.0,
+      "w" : 200.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita" : {
+      "x" : 375.0,
+      "y" : 2660.0,
+      "w" : 200.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_spicysalami" : {
+      "x" : 40.0,
+      "y" : 2300.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price" : {
+      "x" : 40.0,
+      "y" : 2168.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_tomato" : {
+      "x" : 710.0,
+      "y" : 2072.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_ham" : {
+      "x" : 375.0,
+      "y" : 2168.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_base" : {
+      "x" : 375.0,
+      "y" : 2736.0,
+      "w" : 200.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_mozzarella" : {
+      "x" : 375.0,
+      "y" : 2812.0,
+      "w" : 240.0,
+      "h" : 60.0
+    },
+    "lit|25170d498883" : {
+      "x" : 730.0,
+      "y" : 2016.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_tomato" : {
+      "x" : 375.0,
+      "y" : 2528.0,
+      "w" : 200.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_mushroom" : {
+      "x" : 40.0,
+      "y" : 2736.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_base" : {
+      "x" : 40.0,
+      "y" : 2016.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_gorgonzola" : {
+      "x" : 710.0,
+      "y" : 2432.0,
+      "w" : 300.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price" : {
+      "x" : 375.0,
+      "y" : 2396.0,
+      "w" : 200.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#vegetarian" : {
+      "x" : 710.0,
+      "y" : 2868.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_tomato" : {
+      "x" : 375.0,
+      "y" : 1940.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price" : {
+      "x" : 710.0,
+      "y" : 1940.0,
+      "w" : 200.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi" : {
+      "x" : 710.0,
+      "y" : 2204.0,
+      "w" : 260.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price" : {
+      "x" : 40.0,
+      "y" : 2812.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_fontina" : {
+      "x" : 710.0,
+      "y" : 2356.0,
+      "w" : 260.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_mozzarella" : {
+      "x" : 40.0,
+      "y" : 2092.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_base" : {
+      "x" : 40.0,
+      "y" : 2584.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro" : {
+      "x" : 40.0,
+      "y" : 2452.0,
+      "w" : 160.0,
+      "h" : 40.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_pineapple" : {
+      "x" : 375.0,
+      "y" : 2320.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000" : {
+      "x" : 180.0,
+      "y" : 1660.0,
+      "w" : 0.0,
+      "h" : 0.0
+    }
+  },
+  "frames" : [ {
+    "id" : "ontoboard-frame-0743eddf",
+    "label" : "Classification Pattern",
+    "x" : 60.0,
+    "y" : 60.0,
+    "w" : 280.0,
+    "h" : 360.0,
+    "fill" : "#EEF3FA",
+    "stroke" : "#4A90D9",
+    "pattern" : "classification"
+  }, {
+    "id" : "ontoboard-frame-3490c3ed",
+    "label" : "Componency Pattern",
+    "x" : 60.0,
+    "y" : 480.0,
+    "w" : 1840.0,
+    "h" : 760.0,
+    "fill" : "#EEF3FA",
+    "stroke" : "#4A90D9",
+    "pattern" : "componency"
+  }, {
+    "id" : "ontoboard-frame-51cbe28e",
+    "label" : "Price Pattern",
+    "x" : 60.0,
+    "y" : 1300.0,
+    "w" : 280.0,
+    "h" : 340.0,
+    "fill" : "#EEF3FA",
+    "stroke" : "#4A90D9",
+    "pattern" : "price"
+  } ],
+  "notes" : [ ],
+  "prefixColors" : {
+    "http://www.ontologydesignpatterns.org/cp/owl/classification.owl#" : "#3B4652",
+    "http://www.ontologydesignpatterns.org/cp/owl/componency.owl#" : "#7B3FA0",
+    "http://www.ontologydesignpatterns.org/cp/owl/price.owl#" : "#2B7FD4",
+    "https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#" : "#1E7F5C"
+  },
+  "showsEverything" : true,
+  "hidden" : [ ],
+  "collapsed" : [ ],
+  "arrangedByHand" : false
+}

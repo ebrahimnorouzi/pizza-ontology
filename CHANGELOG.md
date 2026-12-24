@@ -3,6 +3,33 @@
 All notable changes to the Pizza Ontology. Versions follow [Semantic Versioning](https://semver.org/);
 each one is a release under `releases/<version>/` and a git tag `v<version>`.
 
+## [1.1.0] - 2026-12-24
+
+Made with OntoBoard 1.160.0 and its assistant (Claude Opus 5.5). Every axiom accepted from the
+assistant carries `dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)"`; its
+conversations are released in `src/ontology/assistant/conversations/released/`.
+
+### Fixed
+- The contradiction HermiT finds in 0.4.0 and 1.0.0: the Price pattern's `hasValue` has the range
+  `xsd:float`, and the five menu prices were `xsd:decimal`. The prices are now `xsd:float` - 8.5,
+  9.5, 10.0, 10.5 and 11.0, the same numbers - and the pattern is kept as published. HermiT finds
+  the ontology consistent and every class satisfiable.
+
+### Added
+- `PIZZA_0001000` *pizza under 10 euros*, a defined class: a pizza with a menu price in euros whose
+  value is below 10 (`xsd:float[< 10.0]`). HermiT puts the margherita and funghi menu items under
+  it; ELK does not read the facet.
+- CQ tests for CQ3 (`every_kind_of_diavola_has_some_topping_that_is_a_spicy_toppi.rq`) and CQ7
+  (`every_menu_price_in_the_data_has_a_value.rq`, `every_menu_price_in_the_data_has_a_currency.rq`):
+  every question now has a test. CQ7's second query, by the class, in `docs/cq/`.
+- `dcterms:contributor` declared, for the assistant's provenance.
+
+### Changed
+- The definitions of the five named pizzas, in one form from their asserted toppings: "A named
+  pizza that has a mozzarella topping and a tomato topping."
+- The project's reasoner is HermiT (`reasoner: HermiT` in ODK's configuration): the build, the
+  releases and the continuous integration. ELK, ODK's default, did not see the contradiction.
+
 ## [1.0.0] - 2026-10-31
 
 ### Changed

@@ -19,11 +19,16 @@ starts. Each iteration here ends in a release with its own semantic version.
 |---|---|---|---|---|
 | CQ1 | What are the base and the toppings of a given pizza? | S1 | `docs/cq/cq1-components.rq` | `src/sparql/cq1_every_pizza_has_a_base.rq` |
 | CQ2 | Which pizzas have a given topping, e.g. mozzarella? | S1 | `docs/cq/cq2-pizzas-with-topping.rq` | `src/sparql/cq2_toppings_are_toppings.rq` |
-| CQ3 | Which pizzas are spicy? | S1 | `docs/cq/cq3-spicy-pizzas.rq` (needs the reasoner) | reasoned release |
+| CQ3 | Which pizzas are spicy? | S1 | `docs/cq/cq3-spicy-pizzas.rq` (needs the reasoner) | `src/sparql/every_kind_of_diavola_has_some_topping_that_is_a_spicy_toppi.rq` |
 | CQ4 | Which pizzas are vegetarian? | S2 | `docs/cq/cq4-vegetarian-pizzas.rq` | `src/sparql/cq4_vegetarian_pizzas_have_no_meat.rq` |
 | CQ5 | How hot is a given pizza? | S2 | `docs/cq/cq5-spiciness.rq` | `src/sparql/cq5_every_pizza_has_a_spiciness_level.rq` |
 | CQ6 | How much does a given pizza cost, and in which currency? | S3 | `docs/cq/cq6-prices.rq` | `src/sparql/cq6_every_pizza_has_a_price.rq` |
-| CQ7 | Which pizzas cost less than 10 euros? | S3 | `docs/cq/cq7-cheaper-than-10.rq` | - |
+| CQ7 | Which pizzas cost less than 10 euros? | S3 | `docs/cq/cq7-cheaper-than-10.rq`; the class `pizza under 10 euros`, `docs/cq/cq7-pizza-under-10-euros.rq` (needs the reasoner) | `src/sparql/every_menu_price_in_the_data_has_a_value.rq` |
+
+Since 1.1.0 every question has a test. CQ3's asks the axiom that makes `Diavola` spicy - a spicy
+salami topping - since the build asks the asserted axioms, where `SpicyPizza` has no subclass yet.
+CQ7 has a second test, `src/sparql/every_menu_price_in_the_data_has_a_currency.rq`: each price
+says its currency. The three were proposed by OntoBoard's assistant (*Competency questions*).
 
 ## Contextual statements
 
@@ -31,14 +36,23 @@ starts. Each iteration here ends in a release with its own semantic version.
 - Toppings are grouped as cheese, meat, vegetable and fruit toppings; some are spicy.
 - A menu item is a particular pizza with its own base, toppings, diet category, spiciness level
   and price.
+- A price's value is an `xsd:float`, the range the Price pattern gives `hasValue`. Up to 1.0.0
+  the values were written as `xsd:decimal`, which no float range admits: HermiT found the
+  ontology inconsistent, ELK did not see it.
 
 ## Reasoning requirements
 
 - **SpicyPizza** is *defined*, not asserted: any pizza with at least one spicy topping. The
   reasoner must place `Diavola` under it, because spicy salami is a spicy topping.
 - **CheesyPizza** likewise: any pizza with at least one cheese topping.
-- Everything stays in OWL 2 EL, so ELK - the reasoner the in-process build uses - classifies it,
-  and in OWL 2 DL, which `validate_profile` checks.
+- **pizza under 10 euros** (`PIZZA_0001000`, 1.1.0) is defined too: any pizza with a menu price in
+  euros whose value is below 10 (`xsd:float[< 10.0]`). The reasoner must put the margherita and
+  funghi menu items under it.
+- The classes and their toppings stay within what ELK classifies. The prices' datatype and the
+  facet of *pizza under 10 euros* are outside OWL 2 EL: only an OWL 2 DL reasoner reads them, so
+  since 1.1.0 the project's reasoner is HermiT (`reasoner: HermiT` in
+  `src/ontology/pizza-odk.yaml`): ODK's build, its releases and the continuous integration all
+  reason with it. The ontology is in OWL 2 DL, which `validate_profile` checks.
 
 ## Patterns chosen
 

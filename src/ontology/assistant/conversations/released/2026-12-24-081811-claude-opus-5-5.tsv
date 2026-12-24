@@ -1,0 +1,166 @@
+turn	asked	model	question	context	kind	term	iri	was	now	why	reasoner	problem	decision	decided	together	edited	adds	removes	prompt
+1	2026-12-24T08:18:11+01:00	anthropic claude-opus-5-5	Why is the ontology inconsistent? Explain the justification in plain language, and say which axiom is most likely the mistake. Then propose the repair as an ontoboard-proposal block: action: remove-axiom when an axiom of the justification is wrong, or action: replace-axiom when it is right in spirit but wrong in a detail (a range, a quantifier, a class), with the axiom copied exactly as the justification shows it.	Why the ontology is inconsistent	Replace an axiom			'has value' Range: xsd:float	'has value' Range: xsd:decimal	The price values are written as xsd:decimal, and in OWL 2 a decimal value is never an xsd:float. Decimal is also the right datatype for prices. This one change resolves all three justifications.		The axiom is in an imported ontology, not in this one; it can only be removed there.	revision asked	2026-12-24T08:22:23+01:00					explain-inconsistency@d535366c
+2	2026-12-24T08:22:23+01:00	anthropic claude-opus-5-5	Revise your proposal for replacing 'has value' Range: xsd:float with 'has value' Range: xsd:decimal: Keep the range. 'has value' is the Price pattern's own term from the ODP portal, imported as published, and its range xsd:float is part of what the pattern says, so it stays in the import. Repair the data instead: write each of the five prices as an xsd:float (margherita 8.50, funghi 9.50, hawaiian 10.00, diavola 10.50, quattro formaggi 11.00; the last two are in the context now), one replace-axiom card for each price assertion. These five amounts are exact in binary floating point.	"Why the ontology is inconsistent
+diavola price
+quattro formaggi price"	Replace an axiom			"'margherita price' 'has value' ""8.50""^^xsd:decimal"	"'margherita price' 'has value' ""8.5""^^xsd:float"	The Price pattern's range for 'has value' is xsd:float, and in OWL 2 a decimal value is never a float. 8.50 is exact in binary floating point.	HermiT 1.4.3.456, on a copy with this change: the ontology is still inconsistent, so this check cannot show what the change does to its classes; that shows once the ontology is consistent.		accepted	2026-12-24T08:23:28+01:00			"DataPropertyAssertion(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price> ""8.5""^^xsd:float)"	"DataPropertyAssertion(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_margherita_price> ""8.50""^^xsd:decimal)"	revise@e840aaa5
+2	2026-12-24T08:22:23+01:00	anthropic claude-opus-5-5	Revise your proposal for replacing 'has value' Range: xsd:float with 'has value' Range: xsd:decimal: Keep the range. 'has value' is the Price pattern's own term from the ODP portal, imported as published, and its range xsd:float is part of what the pattern says, so it stays in the import. Repair the data instead: write each of the five prices as an xsd:float (margherita 8.50, funghi 9.50, hawaiian 10.00, diavola 10.50, quattro formaggi 11.00; the last two are in the context now), one replace-axiom card for each price assertion. These five amounts are exact in binary floating point.	"Why the ontology is inconsistent
+diavola price
+quattro formaggi price"	Replace an axiom			"'funghi price' 'has value' ""9.50""^^xsd:decimal"	"'funghi price' 'has value' ""9.5""^^xsd:float"	Conforms to the pattern's range xsd:float. 9.50 is exact in binary floating point.	HermiT 1.4.3.456, on a copy with this change: the ontology is still inconsistent, so this check cannot show what the change does to its classes; that shows once the ontology is consistent.		accepted	2026-12-24T08:23:34+01:00			"DataPropertyAssertion(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price> ""9.5""^^xsd:float)"	"DataPropertyAssertion(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_funghi_price> ""9.50""^^xsd:decimal)"	revise@e840aaa5
+2	2026-12-24T08:22:23+01:00	anthropic claude-opus-5-5	Revise your proposal for replacing 'has value' Range: xsd:float with 'has value' Range: xsd:decimal: Keep the range. 'has value' is the Price pattern's own term from the ODP portal, imported as published, and its range xsd:float is part of what the pattern says, so it stays in the import. Repair the data instead: write each of the five prices as an xsd:float (margherita 8.50, funghi 9.50, hawaiian 10.00, diavola 10.50, quattro formaggi 11.00; the last two are in the context now), one replace-axiom card for each price assertion. These five amounts are exact in binary floating point.	"Why the ontology is inconsistent
+diavola price
+quattro formaggi price"	Replace an axiom			"'hawaiian price' 'has value' ""10.00""^^xsd:decimal"	"'hawaiian price' 'has value' ""10.0""^^xsd:float"	Conforms to the pattern's range xsd:float. 10.00 is exact in binary floating point.	HermiT 1.4.3.456, on a copy with this change: the ontology is still inconsistent, so this check cannot show what the change does to its classes; that shows once the ontology is consistent.		accepted	2026-12-24T08:23:40+01:00			"DataPropertyAssertion(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price> ""10.0""^^xsd:float)"	"DataPropertyAssertion(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_hawaiian_price> ""10.00""^^xsd:decimal)"	revise@e840aaa5
+2	2026-12-24T08:22:23+01:00	anthropic claude-opus-5-5	Revise your proposal for replacing 'has value' Range: xsd:float with 'has value' Range: xsd:decimal: Keep the range. 'has value' is the Price pattern's own term from the ODP portal, imported as published, and its range xsd:float is part of what the pattern says, so it stays in the import. Repair the data instead: write each of the five prices as an xsd:float (margherita 8.50, funghi 9.50, hawaiian 10.00, diavola 10.50, quattro formaggi 11.00; the last two are in the context now), one replace-axiom card for each price assertion. These five amounts are exact in binary floating point.	"Why the ontology is inconsistent
+diavola price
+quattro formaggi price"	Replace an axiom			"'diavola price' 'has value' ""10.50""^^xsd:decimal"	"'diavola price' 'has value' ""10.5""^^xsd:float"	Clashes with the range in the same way, though it was not in the reported justifications. 10.50 is exact in binary floating point.	HermiT 1.4.3.456, on a copy with this change: the ontology is still inconsistent, so this check cannot show what the change does to its classes; that shows once the ontology is consistent.		accepted	2026-12-24T08:23:45+01:00			"DataPropertyAssertion(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price> ""10.5""^^xsd:float)"	"DataPropertyAssertion(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_diavola_price> ""10.50""^^xsd:decimal)"	revise@e840aaa5
+2	2026-12-24T08:22:23+01:00	anthropic claude-opus-5-5	Revise your proposal for replacing 'has value' Range: xsd:float with 'has value' Range: xsd:decimal: Keep the range. 'has value' is the Price pattern's own term from the ODP portal, imported as published, and its range xsd:float is part of what the pattern says, so it stays in the import. Repair the data instead: write each of the five prices as an xsd:float (margherita 8.50, funghi 9.50, hawaiian 10.00, diavola 10.50, quattro formaggi 11.00; the last two are in the context now), one replace-axiom card for each price assertion. These five amounts are exact in binary floating point.	"Why the ontology is inconsistent
+diavola price
+quattro formaggi price"	Replace an axiom			"'quattro formaggi price' 'has value' ""11.00""^^xsd:decimal"	"'quattro formaggi price' 'has value' ""11.0""^^xsd:float"	Clashes with the range in the same way, though it was not in the reported justifications. 11.00 is exact in binary floating point.	HermiT 1.4.3.456, on a copy with this change: the ontology is still inconsistent, so this check cannot show what the change does to its classes; that shows once the ontology is consistent.		accepted	2026-12-24T08:23:49+01:00			"DataPropertyAssertion(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price> ""11.0""^^xsd:float)"	"DataPropertyAssertion(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#menu_quattro_formaggi_price> ""11.00""^^xsd:decimal)"	revise@e840aaa5
+3	2026-12-24T08:27:05+01:00	anthropic claude-opus-5-5	Which of these competency questions can the ontology not answer yet, and why? Their states come with them, computed by OntoBoard: each question's test asked of the asserted axioms with the imports, as Build asks it. Do not decide the states again. Say in plain language which questions the ontology cannot answer yet, and why. For each question not answered yet, propose the axioms that would answer it. For a question with no test, propose one with an add-test block. Where a test names a term the ontology does not have, say which term it needs: such a test passes without answering anything.	"diavola price
+quattro formaggi price
+Competency questions
+The reasoner, asked again"	Write a test	Every menu price in the data has a value			src/sparql/every_menu_price_in_the_data_has_a_value.rq	CQ7 compares each price's value with 10, so every menu price needs a 'has value'.			rejected	2026-12-24T08:34:12+01:00					explain-questions@7f7391f6
+3	2026-12-24T08:27:05+01:00	anthropic claude-opus-5-5	Which of these competency questions can the ontology not answer yet, and why? Their states come with them, computed by OntoBoard: each question's test asked of the asserted axioms with the imports, as Build asks it. Do not decide the states again. Say in plain language which questions the ontology cannot answer yet, and why. For each question not answered yet, propose the axioms that would answer it. For a question with no test, propose one with an add-test block. Where a test names a term the ontology does not have, say which term it needs: such a test passes without answering anything.	"diavola price
+quattro formaggi price
+Competency questions
+The reasoner, asked again"	Write a test	Every menu price in the data has a currency			src/sparql/every_menu_price_in_the_data_has_a_currency.rq	CQ7 asks for less than 10 euros, so each price must say its currency.			rejected	2026-12-24T08:34:22+01:00					explain-questions@7f7391f6
+4	2026-12-24T08:30:08+01:00	anthropic claude-opus-5-5	Which of these competency questions can the ontology not answer yet, and why? Their states come with them, computed by OntoBoard: each question's test asked of the asserted axioms with the imports, as Build asks it. Do not decide the states again. Say in plain language which questions the ontology cannot answer yet, and why. For each question not answered yet, propose the axioms that would answer it. For a question with no test, propose one with an add-test block. Where a test names a term the ontology does not have, say which term it needs: such a test passes without answering anything.	"diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Write a test	Every kind of spicy pizza has some topping that is a spicy topping			src/sparql/every_kind_of_spicy_pizza_has_some_topping_that_is_a_spicy_t.rq	CQ3 asks which pizzas are spicy, and 'spicy pizza' is defined by its spicy topping. No test asks this yet.			revision asked	2026-12-24T08:42:48+01:00					explain-questions@7f7391f6
+4	2026-12-24T08:30:08+01:00	anthropic claude-opus-5-5	Which of these competency questions can the ontology not answer yet, and why? Their states come with them, computed by OntoBoard: each question's test asked of the asserted axioms with the imports, as Build asks it. Do not decide the states again. Say in plain language which questions the ontology cannot answer yet, and why. For each question not answered yet, propose the axioms that would answer it. For a question with no test, propose one with an add-test block. Where a test names a term the ontology does not have, say which term it needs: such a test passes without answering anything.	"diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Add a class	pizza under 10 euros	https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000		'pizza under 10 euros' SubClassOf pizza	Gives CQ7 a class the reasoner can fill with the pizzas whose price is below 10 euros.			accepted	2026-12-24T08:38:06+01:00			"Declaration(Class(<https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000>))
+AnnotationAssertion(rdfs:label <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> ""pizza under 10 euros""@en)
+SubClassOf(<https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza>)"		explain-questions@7f7391f6
+4	2026-12-24T08:30:08+01:00	anthropic claude-opus-5-5	Which of these competency questions can the ontology not answer yet, and why? Their states come with them, computed by OntoBoard: each question's test asked of the asserted axioms with the imports, as Build asks it. Do not decide the states again. Say in plain language which questions the ontology cannot answer yet, and why. For each question not answered yet, propose the axioms that would answer it. For a question with no test, propose one with an add-test block. Where a test names a term the ontology does not have, say which term it needs: such a test passes without answering anything.	"diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Add an axiom				"'pizza under 10 euros' EquivalentTo pizza and ('has price' some ('menu price' and ('has currency' value euro) and ('has value' some xsd:float[< ""10.0""^^xsd:float])))"	A pizza belongs to this class when it has a menu price in euros whose value is below 10. The facet uses xsd:float because that is the range of 'has value' in the Price pattern.	HermiT 1.4.3.456, on a copy with this change: the ontology stays consistent, and no class becomes unsatisfiable.		accepted	2026-12-24T08:38:45+01:00			"EquivalentClasses(<https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> ObjectIntersectionOf(<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Pizza> ObjectSomeValuesFrom(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasPrice> ObjectIntersectionOf(<https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#MenuPrice> ObjectHasValue(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasCurrency> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#euro>) DataSomeValuesFrom(<http://www.ontologydesignpatterns.org/cp/owl/price.owl#hasValue> DatatypeRestriction(xsd:float facetRestriction(maxExclusive ""10.0""^^xsd:float)))))))"		explain-questions@7f7391f6
+4	2026-12-24T08:30:08+01:00	anthropic claude-opus-5-5	Which of these competency questions can the ontology not answer yet, and why? Their states come with them, computed by OntoBoard: each question's test asked of the asserted axioms with the imports, as Build asks it. Do not decide the states again. Say in plain language which questions the ontology cannot answer yet, and why. For each question not answered yet, propose the axioms that would answer it. For a question with no test, propose one with an add-test block. Where a test names a term the ontology does not have, say which term it needs: such a test passes without answering anything.	"diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Write a test	Every menu price in the data has a value			src/sparql/every_menu_price_in_the_data_has_a_value.rq	CQ7 compares each price's value with 10.			accepted	2026-12-24T08:38:52+01:00					explain-questions@7f7391f6
+4	2026-12-24T08:30:08+01:00	anthropic claude-opus-5-5	Which of these competency questions can the ontology not answer yet, and why? Their states come with them, computed by OntoBoard: each question's test asked of the asserted axioms with the imports, as Build asks it. Do not decide the states again. Say in plain language which questions the ontology cannot answer yet, and why. For each question not answered yet, propose the axioms that would answer it. For a question with no test, propose one with an add-test block. Where a test names a term the ontology does not have, say which term it needs: such a test passes without answering anything.	"diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Write a test	Every menu price in the data has a currency			src/sparql/every_menu_price_in_the_data_has_a_currency.rq	CQ7 asks about euros, so every price must state its currency.			accepted	2026-12-24T08:38:59+01:00					explain-questions@7f7391f6
+5	2026-12-24T08:42:48+01:00	anthropic claude-opus-5-5	Revise your proposal for null has topping: This test passes without answering CQ3: 'spicy pizza' has no asserted subclass, and the build asks the asserted axioms. Write it for the pizza the reasoner puts under 'spicy pizza' instead: Every kind of diavola has some topping that is a spicy topping. It fails if diavola loses its spicy salami, and CQ3 would lose its one answer.	"diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Write a test	Every kind of diavola has some topping that is a spicy topping			src/sparql/every_kind_of_diavola_has_some_topping_that_is_a_spicy_toppi.rq	The reasoner puts diavola under 'spicy pizza' because of its spicy salami, which makes it CQ3's one answer. The test fails if that topping is removed, so CQ3 cannot lose its answer silently.			accepted	2026-12-24T08:43:51+01:00					revise@e840aaa5
+6	2026-12-24T08:47:07+01:00	anthropic claude-opus-5-5	"Suggest a better wording for this definition of diavola, as one ontoboard-proposal block (action: set, property: definition, language: en):
+A named pizza topped with mozzarella, tomato, spicysalami.
+Keep its meaning, and say in the reason what you improved. If it is already good, say so and propose nothing."	"diavola
+diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Set the definition	diavola	https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola	A named pizza topped with mozzarella, tomato, spicysalami.	A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping.	"Fixes the typo ""spicysalami"". Completes the list with ""and"". Names each topping as the axioms do ('mozzarella topping', 'tomato topping', 'spicy salami topping'). The meaning is unchanged: like the axioms, it says diavola has these toppings, not that it has only these."			accepted	2026-12-24T08:47:44+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Diavola> ""A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping.""@en)"		better-wording@87902b47
+7	2026-12-24T08:48:12+01:00	anthropic claude-opus-5-5	"Suggest a better wording for this definition of margherita, as one ontoboard-proposal block (action: set, property: definition, language: en):
+A named pizza topped with mozzarella, tomato.
+Keep its meaning, and say in the reason what you improved. If it is already good, say so and propose nothing."	"margherita
+diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Set the definition	margherita	https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita	A named pizza topped with mozzarella, tomato.	A named pizza that has a mozzarella topping and a tomato topping.	"Replaces the bare list ""mozzarella, tomato"" with a complete phrase joined by ""and"". Names each topping as the axioms do ('mozzarella topping', 'tomato topping'). Matches the wording proposed for diavola. The meaning is unchanged: like the axioms, it says margherita has these toppings, not that it has only these."			accepted	2026-12-24T08:48:42+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Margherita> ""A named pizza that has a mozzarella topping and a tomato topping.""@en)"		better-wording@87902b47
+8	2026-12-24T08:49:06+01:00	anthropic claude-opus-5-5	"Suggest a better wording for this definition of funghi, as one ontoboard-proposal block (action: set, property: definition, language: en):
+A named pizza topped with mozzarella, tomato, mushroom.
+Keep its meaning, and say in the reason what you improved. If it is already good, say so and propose nothing."	"funghi
+diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Set the definition	funghi	https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi	A named pizza topped with mozzarella, tomato, mushroom.	A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping.	"Replaces the bare list ""mozzarella, tomato, mushroom"" with a complete phrase joined by ""and"". Names each topping as the axioms do ('mozzarella topping', 'tomato topping', 'mushroom topping'). Matches the wording proposed for diavola and margherita. The meaning is unchanged: like the axioms, it says funghi has these toppings, not that it has only these."			accepted	2026-12-24T08:49:31+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Funghi> ""A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping.""@en)"		better-wording@87902b47
+9	2026-12-24T08:49:45+01:00	anthropic claude-opus-5-5	"Suggest a better wording for this definition of hawaiian, as one ontoboard-proposal block (action: set, property: definition, language: en):
+A named pizza topped with mozzarella, tomato, ham, pineapple.
+Keep its meaning, and say in the reason what you improved. If it is already good, say so and propose nothing."	"hawaiian
+diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Set the definition	hawaiian	https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian	A named pizza topped with mozzarella, tomato, ham, pineapple.	A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping.	"Replaces the bare list ""mozzarella, tomato, ham, pineapple"" with a complete phrase joined by ""and"". Names each topping as the axioms do ('mozzarella topping', 'tomato topping', 'ham topping', 'pineapple topping'). Matches the wording proposed for the other named pizzas. The meaning is unchanged: like the axioms, it says hawaiian has these toppings, not that it has only these."			accepted	2026-12-24T08:50:19+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#Hawaiian> ""A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping.""@en)"		better-wording@87902b47
+10	2026-12-24T08:50:33+01:00	anthropic claude-opus-5-5	"Suggest a better wording for this definition of quattro formaggi, as one ontoboard-proposal block (action: set, property: definition, language: en):
+A named pizza topped with mozzarella, parmesan, gorgonzola, fontina, tomato.
+Keep its meaning, and say in the reason what you improved. If it is already good, say so and propose nothing."	"quattro formaggi
+diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Set the definition	quattro formaggi	https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi	A named pizza topped with mozzarella, parmesan, gorgonzola, fontina, tomato.	A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping, a fontina topping and a tomato topping.	"Replaces the bare list ""mozzarella, parmesan, gorgonzola, fontina, tomato"" with a complete phrase joined by ""and"". Names each topping as the axioms do ('mozzarella topping', 'parmesan topping', 'gorgonzola topping', 'fontina topping', 'tomato topping'). Matches the wording proposed for the other named pizzas. The meaning is unchanged: like the axioms, it says quattro formaggi has these toppings, not that it has only these."			accepted	2026-12-24T08:50:58+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-ontology/pizza.owl#QuattroFormaggi> ""A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping, a fontina topping and a tomato topping.""@en)"		better-wording@87902b47
+11	2026-12-24T08:51:17+01:00	anthropic claude-opus-5-5	"Write a definition for pizza under 10 euros, as one ontoboard-proposal block (action: set, property: definition). Use the genus-differentia form, ""A <genus> that <differentia>"". The genus is its asserted parent: pizza. Say in the reason what sets it apart from its parent's other subclasses. If the context does not tell you enough, say what you need instead of guessing."	"pizza under 10 euros
+diavola price
+quattro formaggi price
+Competency questions
+spicy pizza
+spiciness level
+pizza
+hot
+has price"	Set the definition	pizza under 10 euros	https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000		A pizza that has a menu price in euros whose value is less than 10.	Its sibling 'named pizza' groups pizzas by their recipe. This class groups pizzas by their menu price: a pizza belongs to it when it has a menu price in euros below 10. The wording follows the EquivalentTo axiom: 'has price' some 'menu price', 'has currency' value euro, 'has value' below 10.0.			accepted	2026-12-24T08:51:42+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-ontology/PIZZA_0001000> ""A pizza that has a menu price in euros whose value is less than 10.""@en)"		suggest-definition@f8c7956c
+12	2026-12-24T08:53:13+01:00	anthropic claude-opus-5-5	"What comes next in this project? OntoBoard worked out the project's state and its one next step; they come with this question as ""Project state"". Do not decide the step again, and do not suggest another. The state is worked out again at each ask: if it differs from what an earlier answer said, the project changed in between, so say what it is now, and never call an earlier answer a mistake. Say in plain language, in two or three sentences, what the step is and why it comes now. If the step has a button, end with one run block for it: action: run, step: its id as ""Project state"" gives it, and a reason. If the step is to define terms, also propose a definition for the first term listed only, in a set block; the next term comes at the next What next?. If questions have no test, you may propose a test for one in an add-test block. If you would propose a test but a term it needs is not in what you can see, do not guess its name: name the terms in a need block, as the fixed rules show, so that the person can add them and ask again. If the last Build failed, say what in its transcript to look at first."	"pizza under 10 euros
+diavola price
+quattro formaggi price
+spicy pizza
+spiciness level
+pizza
+hot
+has price
+Project state"	Write a test	Every menu price in the data has a value			src/sparql/every_menu_price_in_the_data_has_a_value.rq	"""Which pizzas cost less than 10 euros?"" depends on each menu price having a 'has value' to compare with 10. A price without one would be silently left out of 'pizza under 10 euros'."			rejected	2026-12-24T08:55:01+01:00					what-next@244bd60f
+12	2026-12-24T08:53:13+01:00	anthropic claude-opus-5-5	"What comes next in this project? OntoBoard worked out the project's state and its one next step; they come with this question as ""Project state"". Do not decide the step again, and do not suggest another. The state is worked out again at each ask: if it differs from what an earlier answer said, the project changed in between, so say what it is now, and never call an earlier answer a mistake. Say in plain language, in two or three sentences, what the step is and why it comes now. If the step has a button, end with one run block for it: action: run, step: its id as ""Project state"" gives it, and a reason. If the step is to define terms, also propose a definition for the first term listed only, in a set block; the next term comes at the next What next?. If questions have no test, you may propose a test for one in an add-test block. If you would propose a test but a term it needs is not in what you can see, do not guess its name: name the terms in a need block, as the fixed rules show, so that the person can add them and ask again. If the last Build failed, say what in its transcript to look at first."	"pizza under 10 euros
+diavola price
+quattro formaggi price
+spicy pizza
+spiciness level
+pizza
+hot
+has price
+Project state"	Run a step	Turn your questions into tests			Write a test from a question...	Two competency questions have no test yet, so Build cannot tell whether the ontology answers them.			rejected	2026-12-24T08:55:06+01:00					what-next@244bd60f
+13	2026-12-24T08:55:54+01:00	anthropic claude-opus-5-5	"What comes next in this project? OntoBoard worked out the project's state and its one next step; they come with this question as ""Project state"". Do not decide the step again, and do not suggest another. The state is worked out again at each ask: if it differs from what an earlier answer said, the project changed in between, so say what it is now, and never call an earlier answer a mistake. Say in plain language, in two or three sentences, what the step is and why it comes now. If the step has a button, end with one run block for it: action: run, step: its id as ""Project state"" gives it, and a reason. If the step is to define terms, also propose a definition for the first term listed only, in a set block; the next term comes at the next What next?. If questions have no test, you may propose a test for one in an add-test block. If you would propose a test but a term it needs is not in what you can see, do not guess its name: name the terms in a need block, as the fixed rules show, so that the person can add them and ask again. If the last Build failed, say what in its transcript to look at first."	"pizza under 10 euros
+diavola price
+quattro formaggi price
+spicy pizza
+spiciness level
+pizza
+hot
+has price
+Project state"	Run a step	Release the changes			Release...	src/ontology/pizza-edit.owl has changed since the newest release, and all other checks are clear, so the changes can be made into a citable version.			not decided						what-next@244bd60f

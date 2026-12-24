@@ -6,6 +6,7 @@ description: "A pizza ontology built with OntoBoard from ontology design pattern
 uribase: https://ebrahimnorouzi.github.io/pizza-ontology
 license: https://creativecommons.org/licenses/by/4.0/
 repo: pizza
+reasoner: HermiT
 release_artefacts:
   - full
 primary_release: full

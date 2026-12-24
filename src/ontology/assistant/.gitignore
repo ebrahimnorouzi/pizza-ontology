@@ -1,0 +1,3 @@
+# OntoBoard: saved conversations stay out of git unless their author released them (Settings > Save conversations in this project).
+conversations/*
+!conversations/released/
